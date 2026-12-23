@@ -1,7 +1,0 @@
-{
-  "name": "minh-thong/store",
-  "description": "Store SMTP integration",
-  "type": "project",
-  "require": {"php": ">=8.1", "phpmailer/phpmailer": "^7.0"},
-  "config": {"sort-packages": true, "allow-plugins": false}
-}
