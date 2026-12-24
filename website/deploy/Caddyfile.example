@@ -1,0 +1,49 @@
+# Replace domain, root and PHP-FPM socket. Caddy automatically issues TLS for public domain.
+shop.example.com {
+    root * /srv/store
+    header {
+        X-Content-Type-Options nosniff
+        X-Frame-Options DENY
+        Referrer-Policy strict-origin-when-cross-origin
+        Permissions-Policy "camera=(), microphone=(), geolocation=()"
+        Cross-Origin-Resource-Policy same-origin
+        Strict-Transport-Security "max-age=31536000"
+        Content-Security-Policy "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; media-src 'self' blob:; connect-src 'self'; object-src 'none'; base-uri 'self'; frame-ancestors 'none'; form-action 'self'"
+        -Server
+    }
+    request_body {
+        max_size 32MB
+    }
+    route {
+        @hidden path_regexp hidden (^|/)\.
+        respond @hidden 404
+        @homepage path /
+        handle @homepage {
+            rewrite * /page.php?_store_page=index.html
+            php_fastcgi unix//run/php/php8.4-fpm.sock
+        }
+        @html path_regexp html ^/([a-zA-Z0-9-]+\.html)$
+        handle @html {
+            rewrite * /page.php?_store_page={re.html.1}
+            php_fastcgi unix//run/php/php8.4-fpm.sock
+        }
+        @api path /api.php /payment-notify.php /page.php
+        handle @api {
+            php_fastcgi unix//run/php/php8.4-fpm.sock
+        }
+        @unsafe_asset path_regexp unsafe (?i)^/assets/.*\.(php[0-9]*|phtml|phar|cgi|pl|py|asp[x]?|jsp|shtml|html?|js|mjs|css)(\.|$)
+        respond @unsafe_asset 404
+        @music path_regexp music "^/assets/music/[a-zA-Z0-9_-]{1,80}\.(mp3|ogg)$"
+        handle @music {
+            header Cache-Control "public, max-age=3600, must-revalidate"
+            file_server
+        }
+        @static path_regexp static (?i)^(/assets/.+\.(jpg|jpeg|jfif|png|webp|gif|svg|mp4|mov|webm|woff2)|/(admin|khach-hang|dung-chung|config)/.+\.(js|css))$
+        handle @static {
+            header Cache-Control "public, max-age=3600, must-revalidate"
+            encode gzip
+            file_server
+        }
+        respond 404
+    }
+}

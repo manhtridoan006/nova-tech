@@ -1,0 +1,23 @@
+# Apache 2.4 with mod_ssl, mod_headers, mod_rewrite and PHP handler.
+# Replace hostname, paths, TLS cert. Enable the included site's .htaccess.
+<VirtualHost *:80>
+    ServerName shop.example.com
+    Redirect permanent / https://shop.example.com/
+</VirtualHost>
+<VirtualHost *:443>
+    ServerName shop.example.com
+    DocumentRoot "/srv/store"
+    SSLEngine on
+    SSLCertificateFile "/etc/ssl/store/fullchain.pem"
+    SSLCertificateKeyFile "/etc/ssl/store/privkey.pem"
+    SSLProtocol -all +TLSv1.2 +TLSv1.3
+    <Directory "/srv/store">
+        AllowOverride All
+        Options -Indexes
+        Require all granted
+        LimitRequestBody 33554432
+    </Directory>
+    Header always set Strict-Transport-Security "max-age=31536000"
+    # For mod_php: set STORE_MODE production and database variables in private server configuration.
+    # For PHP-FPM: set environment in protected pool configuration, not in .htaccess.
+</VirtualHost>

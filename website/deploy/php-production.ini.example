@@ -1,0 +1,26 @@
+; Merge with production php.ini (enable pdo_mysql, mbstring, fileinfo, openssl, curl).
+display_errors=Off
+display_startup_errors=Off
+log_errors=On
+expose_php=Off
+allow_url_include=Off
+session.use_strict_mode=1
+session.use_only_cookies=1
+session.use_trans_sid=0
+session.cookie_httponly=1
+session.cookie_secure=1
+session.cookie_samesite=Lax
+session.gc_maxlifetime=86400
+upload_max_filesize=30M
+post_max_size=32M
+max_file_uploads=5
+max_input_vars=1000
+max_execution_time=60
+memory_limit=256M
+
+; V21: enable Zend OPcache extension in your PHP installation first.
+opcache.enable=1
+opcache.memory_consumption=128
+opcache.max_accelerated_files=10000
+opcache.validate_timestamps=1
+opcache.revalidate_freq=2

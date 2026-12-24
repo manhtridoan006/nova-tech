@@ -1,0 +1,92 @@
+/* Admin Orders: Tabs, Toolbar & Pagination */
+.order-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .45rem;
+  padding: 0 .95rem .85rem;
+  border-bottom: 1px solid var(--line);
+}
+.order-tab {
+  display: inline-flex;
+  align-items: center;
+  gap: .45rem;
+  padding: .45rem .75rem;
+  border: 1px solid var(--line);
+  border-radius: 2rem;
+  background: white;
+  color: var(--muted);
+  font-size: .8rem;
+  font-weight: 600;
+}
+.order-tab:hover { border-color: #bfa7ed; color: var(--purple); }
+.order-tab[aria-pressed="true"] {
+  background: var(--purple);
+  border-color: var(--purple);
+  color: white;
+}
+.tab-count {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 1.35rem;
+  padding: .1rem .38rem;
+  border-radius: 1rem;
+  background: var(--wash);
+  color: var(--ink);
+  font-size: .72rem;
+  font-weight: 700;
+}
+.order-tab[aria-pressed="true"] .tab-count {
+  background: rgba(255, 255, 255, .22);
+  color: white;
+}
+.order-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  gap: .65rem;
+  padding: .85rem .95rem;
+  background: #fbfafe;
+  border-bottom: 1px solid var(--line);
+}
+.order-toolbar > input[type="search"] {
+  flex: 1 1 14rem;
+  min-width: 12rem;
+}
+.order-toolbar label {
+  display: grid;
+  gap: .25rem;
+  font-size: .74rem;
+  font-weight: 600;
+  color: var(--muted);
+}
+.pagination {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: .75rem;
+  padding: .85rem .95rem;
+  border-top: 1px solid var(--line);
+  background: white;
+}
+.pagination-info { font-size: .8rem; color: var(--muted); }
+.pagination-controls { display: flex; flex-wrap: wrap; align-items: center; gap: .35rem; }
+.page-btn {
+  min-width: 2rem;
+  height: 2rem;
+  padding: 0 .6rem;
+  border: 1px solid var(--line);
+  border-radius: .45rem;
+  background: white;
+  color: var(--ink);
+  font-size: .8rem;
+  font-weight: 600;
+}
+.page-btn:hover:not(:disabled) { border-color: #bfa7ed; color: var(--purple); background: var(--wash); }
+.page-btn[aria-current="page"] {
+  background: var(--purple);
+  border-color: var(--purple);
+  color: white;
+}
+.page-ellipsis { padding: 0 .25rem; color: var(--muted); font-size: .85rem; }
