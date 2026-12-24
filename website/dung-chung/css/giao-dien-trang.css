@@ -1,0 +1,53 @@
+/* Thương hiệu riêng của trang đăng nhập/đăng ký và hỗ trợ.
+   Các màu chỉ ảnh hưởng bên trong màn hình đã được Admin tùy chỉnh. */
+[data-page-appearance][data-appearance-ready] :is(.auth-aside,.support-hero) {
+  color: var(--appearance-hero-text);
+  background: linear-gradient(var(--appearance-scrim),var(--appearance-scrim)),
+              linear-gradient(125deg,var(--appearance-start),var(--appearance-end));
+}
+[data-page-appearance][data-appearance-ready] :is(.auth-aside h2,.auth-aside li,.auth-aside li i,.support-hero .eyebrow,.support-hero p:not(.eyebrow)) {
+  color:var(--appearance-hero-text);
+}
+[data-page-appearance][data-appearance-ready] .account-pill {
+  color:var(--appearance-hero-text);
+  background:#80808030;
+}
+[data-page-appearance][data-appearance-ready] .support-hero-icon {
+  color:var(--appearance-hero-text);background:#80808030;
+}
+[data-page-appearance][data-appearance-ready] .support-hero-icon:has(img:not([hidden])) {
+  width:min(34%,14rem);height:9rem;overflow:hidden;padding:0;
+}
+[data-page-appearance][data-appearance-ready] .support-hero-icon img {
+  width:100%;height:100%;object-fit:cover;display:block;
+}
+[data-page-appearance][data-appearance-ready] :is(.auth-form .button,.support-card .button-purple,.appearance-demo-button) {
+  color:var(--appearance-button-text);
+  background:var(--appearance-accent);
+}
+[data-page-appearance][data-appearance-ready] :is(.auth-form .button,.support-card .button-purple):hover:not(:disabled){filter:brightness(.93)}
+[data-page-appearance][data-appearance-ready] :is(.auth-switch a,.auth-form .text-button) {
+  color:var(--appearance-link);
+}
+[data-page-appearance][data-appearance-ready] [data-appearance],
+[data-page-appearance][data-appearance-ready] [data-appearance-faq] :is(summary,p) {
+  overflow-wrap:anywhere;white-space:pre-line;
+}
+[data-page-appearance][data-appearance-layout="center"] .auth-card {
+  grid-template-columns:minmax(0,1fr);max-width:720px;margin-inline:auto;min-height:31rem;
+}
+[data-page-appearance][data-appearance-layout="center"] .auth-aside {display:none}
+[data-page-appearance][data-appearance-layout="form-first"] [data-appearance-faq] {order:2}
+[data-page-appearance][data-appearance-layout="form-first"] [data-appearance-form] {order:1}
+[data-page-appearance][data-appearance-layout="stacked"] .support-grid {grid-template-columns:minmax(0,1fr)}
+@media(min-width:691px) {
+  [data-page-appearance][data-appearance-layout="right"] .auth-card {
+    grid-template-columns:minmax(0,1fr) 46%;
+  }
+  [data-page-appearance][data-appearance-layout="right"] .auth-aside {order:2}
+  [data-page-appearance][data-appearance-layout="right"] .auth-side {order:1}
+}
+@media(max-width:690px){
+  [data-page-appearance][data-appearance-layout="center"] .auth-card {min-height:0}
+  [data-page-appearance][data-appearance-ready] .support-hero-icon:has(img:not([hidden])) {height:5rem;width:5rem}
+}

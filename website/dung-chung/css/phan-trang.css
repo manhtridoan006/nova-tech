@@ -1,0 +1,10 @@
+.pagination-bar{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px;padding:18px 0;min-width:0}
+.pager-count{color:var(--muted);font-size:.87rem;font-weight:550}
+.pager-buttons{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+.pager-buttons button,.pager-buttons span{display:grid;place-items:center;min-width:36px;height:36px;border-radius:9px;font-size:.88rem;font-weight:600;color:var(--ink);border:1px solid var(--line);background:white;font-variant-numeric:tabular-nums;padding:0 .6rem}
+.pager-buttons button[aria-current="page"]{background:var(--purple);color:white;border-color:var(--purple)}
+.pager-buttons button:not([aria-current]):not(:disabled):hover{border-color:var(--purple);color:var(--purple);background:#f3edff}
+.pager-buttons span{border-color:transparent;background:transparent;min-width:16px;padding:0}
+.pager-buttons button:disabled{opacity:.35}
+#admin-product-pager{padding:1rem}
+@media(max-width:520px){.pagination-bar{justify-content:center}.pager-count{width:100%;text-align:center}.pager-buttons{gap:4px}.pager-buttons button{min-width:32px;height:34px}}

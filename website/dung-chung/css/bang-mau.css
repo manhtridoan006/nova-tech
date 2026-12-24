@@ -1,0 +1,11 @@
+/* Các màu nghiệp vụ như giảm giá, lỗi, thành công được giữ nguyên. */
+:root[data-store-theme] .button-purple:hover {background:var(--violet)}
+:root[data-store-theme] .soft-icon,:root[data-store-theme] .pill.purple {background:var(--soft);color:var(--purple)}
+:root[data-store-theme=admin] .admin-nav a:hover:not([aria-current]),:root[data-store-theme=admin] .visit-store:hover{background:color-mix(in srgb,var(--navy) 75%,white)}
+:root[data-store-theme=admin] .visit-store{background:color-mix(in srgb,var(--navy) 87%,white)}
+:root[data-store-theme=admin] .admin-nav a[aria-current]{background:var(--purple);color:#fff}
+:root[data-store-theme=shop] .tools .topcart:hover,:root[data-store-theme] .pager-buttons button:not([aria-current]):not(:disabled):hover{background:var(--soft)}
+:root[data-store-theme=shop] #search:focus-within{box-shadow:0 0 0 3px var(--soft)}
+:root[data-store-theme] .brand-icon:not(.lime),:root[data-store-theme=admin] .editor-badge {background:var(--purple)}
+:root[data-store-theme=shop] #profile-identity {background:linear-gradient(125deg,var(--violet),var(--purple))}
+:root[data-store-theme=admin] .appearance-layout-option input {accent-color:var(--purple)}

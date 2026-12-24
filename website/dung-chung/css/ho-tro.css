@@ -1,0 +1,13 @@
+.support-copy { font-size: .88rem; line-height: 1.5; color: var(--muted); }
+
+.support-table .support-subject { min-width: 10rem; white-space: normal; overflow-wrap: anywhere; }
+.support-subject small { color: var(--muted); margin-top: .25rem; font-size: .8em; }
+.support-thread-subject { font-size: 1.1rem; font-weight: 700; overflow-wrap: anywhere; }
+.support-thread-meta { display: flex; align-items: center; flex-wrap: wrap; gap: .45rem; margin-top: .4rem; color: var(--muted); }
+.support-messages { display: grid; gap: .65rem; padding: 0; margin: .9rem 0; list-style: none; max-height: 17rem; overflow: auto; }
+.support-message { border: 1px solid var(--line); border-radius: .65rem; padding: .75rem; background: #fbfafd; }
+.staff-message { background: #f1ebfd; }
+.support-message > div { display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: .4rem; }
+.support-message small { color: var(--muted); }
+.support-message p { margin-top: .4rem; white-space: pre-wrap; overflow-wrap: anywhere; line-height: 1.45; }
+.support-status-controls { margin-top: .8rem; }

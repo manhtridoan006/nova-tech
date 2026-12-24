@@ -1,0 +1,23 @@
+@font-face{font-family:Inter;src:url("../../assets/brand/inter.woff2") format("woff2");font-display:swap}
+*{box-sizing:border-box}
+.maintenance-body{margin:0;min-height:100vh;display:grid;place-items:center;padding:28px 16px;background:radial-gradient(ellipse at 25% 12%,#e8e0ff 0,transparent 45%),radial-gradient(ellipse at 85% 75%,#dbeafe 0,transparent 50%),#f5f4fa;color:#19152c;font-family:Inter,system-ui,sans-serif}
+.maintenance-shell{width:min(100%,580px)}
+.maintenance-brand{display:flex;align-items:center;justify-content:center;gap:10px;font-size:15px;font-weight:700;margin-bottom:24px;color:#3a2b60}
+.maintenance-brand img{border-radius:10px}
+.maintenance-card{background:#fff;border:1px solid #e5e1f0;border-radius:28px;padding:clamp(26px,6vw,48px);text-align:center;box-shadow:0 24px 70px #31206415}
+.maintenance-symbol{position:relative;width:92px;height:92px;margin:0 auto 24px;border-radius:25px;display:grid;place-items:center;background:linear-gradient(145deg,#ede9fe,#e0e7ff);color:#6235d9;font-size:56px}
+.maintenance-status{display:inline-flex;align-items:center;gap:8px;border-radius:100px;padding:7px 12px;background:#fff6dc;color:#925c09;font-size:12px;font-weight:700}
+.maintenance-status span{width:8px;height:8px;border-radius:50%;background:#f4a919}
+.maintenance-card h1{font-size:clamp(26px,5.5vw,37px);line-height:1.15;letter-spacing:-1.3px;margin:18px 0 12px}
+.maintenance-message{font-size:15px;line-height:1.75;color:#625e73;overflow-wrap:anywhere;margin:0 0 26px}
+.maintenance-primary{appearance:none;border:0;border-radius:12px;background:#6535e6;color:white;padding:13px 24px;font:inherit;font-weight:700;cursor:pointer;min-height:44px}
+.maintenance-primary:hover{background:#5328c9}
+.maintenance-primary:disabled{opacity:.65;cursor:wait}
+.maintenance-primary:focus-visible,.maintenance-admin summary:focus-visible,.maintenance-admin input:focus-visible{outline:3px solid #b8a2ff;outline-offset:2px}
+.maintenance-check{font-size:13px;color:#706b80;line-height:1.5;margin:14px 0 0}
+.maintenance-admin{margin-top:18px;border:1px solid #e5e1f0;background:#fff;border-radius:16px;padding:16px 20px}
+.maintenance-admin summary{cursor:pointer;font-size:14px;color:#554875;font-weight:600}
+.maintenance-admin form{display:grid;gap:12px;margin-top:18px}
+.maintenance-admin label{font-size:13px;font-weight:600;display:grid;gap:6px}
+.maintenance-admin input{font:inherit;border-radius:9px;padding:11px;border:1px solid #dcd7e9;min-width:0;width:100%}
+.maintenance-admin .maintenance-check{margin:0;color:#a43838}
