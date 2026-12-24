@@ -24,7 +24,7 @@ nova-tech/
 
 | Sprint | Mục tiêu chính | Trạng thái |
 | :---: | :--- | :---: |
-| **Sprint 1** | Khởi tạo Repo & Jira; Đặc tả SRS & Use Case (`docs/`); Figma v1 (`design/`); Kịch bản kiểm thử trắng (`testing/`); Khởi tạo Core & CSDL MySQL (`website/`). | ✅ Hoàn thành |
-| **Sprint 2** | Thiết kế chi tiết (ERD, Sequence, Data Dictionary); Figma v2; Phân hệ Khách hàng (Storefront); Kiểm thử đợt  & log Bug trên Jira. | ⏳ Đang thực hiện |
-| **Sprint 3** | Phân hệ Quản trị (Admin), Doanh nghiệp & Deploy; Sửa lỗi trọng yếu & Re-test. | ⬜ Chưa bắt đầu |
-| **Sprint 4** | Tổng hợp báo cáo kiểm thử  Hướng dẫn cài đặt XAMPP; Slide thuyết trình (Canva) & Báo cáo đồ án tổng hợp. | ⬜ Chưa bắt đầu |
+| **Sprint 1** | Khởi tạo Repo & Jira; Đặc tả SRS & Use Case (`docs/`); Figma v1 (`design/`); Kịch bản kiểm thử trắng (`testing/`); Khởi tạo Core & CSDL MySQL (`website/`). | 
+| **Sprint 2** | Thiết kế chi tiết (ERD, Sequence, Data Dictionary); Figma v2; Phân hệ Khách hàng (Storefront); Kiểm thử đợt  & log Bug trên Jira. | 
+| **Sprint 3** | Phân hệ Quản trị (Admin), Doanh nghiệp & Deploy; Sửa lỗi trọng yếu & Re-test. | 
+| **Sprint 4** | Tổng hợp báo cáo kiểm thử  Hướng dẫn cài đặt XAMPP; Slide thuyết trình (Canva) & Báo cáo đồ án tổng hợp. | 
