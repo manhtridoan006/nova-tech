@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>code lỏ store</title>
+  <link rel="preload" as="image" href="assets/brand/iphone-banner.webp">
+  <link rel="icon" href="assets/brand/code-lo.svg">
+  <link rel="preload" as="font" type="font/woff2" href="assets/brand/inter.woff2" crossorigin>
+  <script type="module" src="dung-chung/js/ket-noi-giao-dien.js?v=29"></script>
+</head>
+<body data-page="store">
+<!-- Đầu và cuối trang nằm trong khach-hang/giao-dien/layout.js -->
+<main class="wrap">
+  <section id="shop-module" class="inner-page" hidden>
+    <a href="index.html" class="back-link"><i data-icon="back"></i> Về cửa hàng</a>
+    <div class="panel product-info"><h1></h1><div id="shop-content"></div></div>
+  </section>
+  <div id="home" hidden>
+    <button type="button" id="reopen-notice" aria-haspopup="dialog" aria-controls="home-notice" aria-expanded="false" hidden><i data-i="help"></i> Thông báo cửa hàng</button>
+    <section class="banners" aria-label="Sản phẩm nổi bật">
+      <div id="spot" aria-roledescription="trình chiếu" role="region" aria-label="Bộ sưu tập nổi bật">
+        <div id="slide" aria-live="polite"></div>
+        <div class="dots" id="dots"></div>
+        <div id="banner-controls" hidden><button type="button" id="banner-toggle" aria-pressed="false">Tạm dừng</button></div>
+      </div>
+      <div class="promos" id="promos" aria-label="Banner khuyến mãi" hidden>
+        <section class="banner-side-slot" id="banner-side-top" aria-label="Banner phụ trên" hidden>
+          <div class="side-banner-content"></div>
+          <div class="side-banner-dots" hidden></div>
+        </section>
+        <section class="banner-side-slot" id="banner-side-bottom" aria-label="Banner phụ dưới" hidden>
+          <div class="side-banner-content"></div>
+          <div class="side-banner-dots" hidden></div>
+        </section>
+      </div>
+    </section>
+    <section class="contact-block " data-contact-slot hidden aria-label="Liên hệ quản trị viên">
+  <div class="contact-block-inner">
+    <div class="contact-block-heading"><h2>Liên hệ quản trị viên</h2><p>Chọn kênh thuận tiện để được cửa hàng hỗ trợ.</p></div>
+    <div class="contact-links" data-contact-links></div>
+  </div>
+</section>
+    <section id="sale" aria-label="Flash Sale">
+      <div class="sale-title">
+        <h2><i data-i="bolt"></i><span id="sale-name">Flash Sale</span></h2>
+        <div class="timer"><span id="sale-label">Kết thúc sau</span><div id="clock" role="timer" aria-label="Thời gian còn lại"><b>00</b><small>ngày</small><b>00</b><i>:</i><b>00</b><i>:</i><b>00</b></div></div>
+        <a class="all" href="index.html?flash-sale=1">Xem tất cả</a>
+      </div>
+      <div id="deals" class="cards"></div>
+    </section>
+  </div>
+  <div id="san-pham"></div>
+  <section id="catalog" aria-labelledby="title">
+    <a id="back" class="link" href="index.html" hidden><i data-i="home"></i> Về trang chủ</a>
+    <div class="heading">
+      <h2 id="title">Gợi ý cho bạn</h2>
+      <div class="filters">
+        <label><select id="price" aria-label="Mức giá"><option value="">Tất cả mức giá</option><option value="0,5000000">Dưới 5 triệu</option><option value="5000000,15000000">Từ 5 đến dưới 15 triệu</option><option value="15000000,25000000">Từ 15 đến dưới 25 triệu</option><option value="25000000,2000000001">Từ 25 triệu</option></select><i data-i="chevron"></i></label>
+        <label><select id="order" aria-label="Sắp xếp sản phẩm"><option value="">Nổi bật</option><option value="asc">Giá thấp đến cao</option><option value="desc">Giá cao đến thấp</option><option value="deal">Giảm nhiều nhất</option></select><i data-i="chevron"></i></label>
+      </div>
+    </div>
+    <div id="filter-list"></div>
+    <div class="s27-filters"><label>Thương hiệu <select id="shopping-brand" aria-label="Lọc thương hiệu"><option value="">Tất cả hãng</option></select></label><label class="s27-check"><input type="checkbox" id="shopping-stock"> Chỉ còn hàng</label><button class="text-button" type="button" id="shopping-reset">Xóa bộ lọc</button></div>
+    <p id="found" aria-live="polite" hidden></p>
+    <div class="cards" id="list"><p class="empty" role="status">Đang tải sản phẩm…</p></div>
+    <nav class="pagination-bar" id="product-pagination" aria-label="Phân trang sản phẩm" hidden></nav>
+  </section>
+  <section class="panel s27-section" id="shopping-recent" hidden></section>
+  <p id="store-status" class="visually-hidden" role="status"></p>
+  
+</main>
+  <section class="service-strip" aria-label="Dịch vụ của code lỏ store" data-shop-label-prefix="Dịch vụ của ">
+    <div class="container services">
+      <div><i data-icon="shield"></i><span><strong>Chính hãng 100%</strong><small>Bảo hành theo hãng</small></span></div>
+      <div><i data-icon="truck"></i><span><strong>Giao hàng nhanh</strong><small>Miễn phí từ 1.000.000 đ</small></span></div>
+      <a href="ho-tro.html" class="service-support"><i data-icon="headphones"></i><span><strong>Hỗ trợ khách hàng</strong><small>Tra cứu và gửi yêu cầu hỗ trợ</small></span></a>
+    </div>
+  </section>
+  <dialog id="home-notice" role="dialog" aria-modal="true" aria-labelledby="home-notice-title"></dialog>
+</body>
+</html>

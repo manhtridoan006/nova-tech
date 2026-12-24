@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>code lỏ store · Hỗ trợ khách hàng</title>
+  <link rel="icon" href="assets/brand/code-lo.svg">
+  <link rel="preload" as="font" type="font/woff2" href="assets/brand/inter.woff2" crossorigin>
+  <script type="module" src="dung-chung/js/ket-noi-giao-dien.js?v=29"></script>
+</head>
+<body data-page="support">
+<!-- Đầu và cuối trang nằm trong shop/layout.js -->
+  <main class="inner-page support-page" data-page-appearance="support">
+    <div class="container">
+      <a class="back-link" href="index.html"><i data-icon="back"></i> Về cửa hàng</a>
+      <section class="support-hero" aria-labelledby="support-title">
+        <div>
+          <p class="eyebrow" data-shop-name>code lỏ store</p>
+          <h1 id="support-title" data-appearance="title">Hỗ trợ khách hàng</h1>
+          <p data-appearance="description">Tìm câu trả lời về đơn hàng, giao hàng và tài khoản, hoặc gửi yêu cầu trực tiếp cho cửa hàng.</p>
+        </div>
+        <div class="support-hero-icon" aria-hidden="true"><i data-icon="headphones"></i><img data-appearance-image alt="" hidden></div>
+      </section>
+      <section class="contact-block " data-contact-slot hidden aria-label="Liên hệ quản trị viên">
+  <div class="contact-block-inner">
+    <div class="contact-block-heading"><h2>Liên hệ quản trị viên</h2><p>Chọn kênh thuận tiện để được cửa hàng hỗ trợ.</p></div>
+    <div class="contact-links" data-contact-links></div>
+  </div>
+</section>
+      <div class="support-grid">
+        <section class="panel support-card" data-appearance-faq aria-labelledby="faq-title">
+          <h2 id="faq-title" data-appearance="faq_title">Câu hỏi thường gặp</h2>
+          <details><summary>Tôi xem tiến độ đơn hàng ở đâu?</summary><p>Mở biểu tượng tài khoản rồi chọn <strong>Đơn hàng của tôi</strong> để xem chi tiết và trạng thái giao hàng.</p></details>
+          <details><summary>Khi nào tôi được miễn phí giao hàng?</summary><p>Đơn từ 1.000.000 đ được miễn phí giao hàng. Đơn dưới mức này có phí 30.000 đ, hiển thị trong giỏ trước khi đặt hàng.</p></details>
+          <details><summary>Cửa hàng nhận thanh toán thế nào?</summary><p>Bạn thanh toán khi nhận hàng. Tổng tiền gồm tiền sản phẩm và phí giao hàng nếu có.</p></details>
+          <details><summary>Tôi muốn đổi địa chỉ hoặc hủy đơn thì sao?</summary><p>Vào <strong>Đơn hàng của tôi</strong>, chọn mã đơn đang chờ xác nhận để đổi địa chỉ hoặc hủy đơn. Nếu đơn đã được xác nhận, hãy gửi yêu cầu hỗ trợ kèm mã đơn.</p></details>
+          <details><summary>Tôi gặp sự cố với tài khoản thì làm thế nào?</summary><p>Nếu vẫn đăng nhập được, hãy gửi yêu cầu với chủ đề <strong>Tài khoản</strong>. Nếu đã quên mật khẩu, bạn cần liên hệ người quản trị cửa hàng để được hỗ trợ.</p></details>
+        </section>
+        <section class="panel support-card" data-appearance-form aria-labelledby="support-form-title">
+          <h2 id="support-form-title" data-appearance="form_title">Gửi yêu cầu</h2>
+          <p class="support-copy" data-appearance="form_description">Bạn có thể xem phản hồi ngay trên trang này.</p>
+          <div id="support-auth-state"><p class="support-copy">Đang tải tài khoản…</p></div>
+          <form id="support-form" class="shop-form" hidden>
+            <label>Chủ đề<select name="category" required>
+              <option value="order">Đơn hàng</option>
+              <option value="product">Sản phẩm</option>
+              <option value="account">Tài khoản</option>
+              <option value="other">Khác</option>
+            </select></label>
+            <label>Đơn liên quan<select name="order_id" id="support-order"><option value="">Không chọn đơn</option></select></label>
+            <label>Tiêu đề<input name="subject" maxlength="140" placeholder="Ví dụ: Cần đổi địa chỉ nhận hàng" required></label>
+            <label>Nội dung<textarea name="message" maxlength="2500" placeholder="Mô tả yêu cầu của bạn" required></textarea></label>
+            <p class="form-message" role="alert"></p>
+            <button class="button button-purple" type="submit">Gửi yêu cầu</button>
+          </form>
+        </section>
+      </div>
+      <section class="panel support-card support-history" id="support-history" aria-labelledby="support-history-title" hidden>
+        <h2 id="support-history-title">Yêu cầu của tôi</h2>
+        <p class="support-copy" id="support-notice" role="status"></p>
+        <div id="support-items"></div>
+      </section>
+    </div>
+  </main>
+</body>
+</html>

@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>code lỏ store · Giỏ hàng</title>
+  <link rel="icon" href="assets/brand/code-lo.svg">
+  <link rel="preload" as="font" type="font/woff2" href="assets/brand/inter.woff2" crossorigin>
+  <script type="module" src="dung-chung/js/ket-noi-giao-dien.js?v=29"></script>
+</head>
+<body data-page="cart">
+<!-- Đầu và cuối trang nằm trong shop/layout.js -->
+  <main class="inner-page cart-page">
+    <div class="container">
+      <a class="back-link" href="index.html"><i data-icon="back"></i> Về cửa hàng</a>
+      <p class="eyebrow">Mua sắm tại <span data-shop-name>code lỏ store</span></p>
+      <h1>Giỏ hàng</h1>
+      <div id="cart-admin-notice" class="empty" hidden>
+        Tài khoản quản trị không sử dụng chức năng giỏ hàng và đặt mua sản phẩm. <a class="text-button" href="quan-ly.html">Mở trang quản lý</a>
+      </div>
+      <div id="cart-notice" class="cart-notice" role="status" hidden>
+        <span class="notice-icon"><i data-icon="check"></i></span>
+        <div><strong>Đã thêm sản phẩm vào giỏ</strong><p id="cart-notice-text"></p></div>
+      </div>
+      <div class="cart-grid" id="cart-page-content">
+        <section class="panel cart-lines" aria-labelledby="cart-title">
+          <div class="panel-heading">
+            <h2 id="cart-title">Sản phẩm trong giỏ</h2>
+            <span id="cart-items-count"></span><button type="button" class="text-button danger" id="shopping-remove-selected" hidden>Xóa đã chọn</button>
+          </div>
+          <label class="cart-select-all" id="cart-select-all-wrap" hidden>
+            <input type="checkbox" id="cart-select-all" checked>
+            <span>Chọn tất cả sản phẩm để thanh toán</span>
+          </label>
+          <ul class="cart-line-list" id="cart-lines"></ul>
+          <p class="empty" id="cart-empty" hidden>Giỏ hàng của bạn đang trống.</p>
+          <a class="back-link cart-continue" href="index.html#san-pham"><i data-icon="back"></i> Tiếp tục mua sắm</a>
+        </section>
+        <aside class="panel order-summary" aria-labelledby="summary-title">
+          <h2 id="summary-title">Tóm tắt đơn hàng</h2>
+          <dl>
+            <div><dt>Sản phẩm đã chọn</dt><dd id="cart-selected-count">0 sản phẩm</dd></div>
+            <div><dt>Tạm tính</dt><dd id="cart-subtotal">0 đ</dd></div>
+            <div><dt>Phí giao hàng</dt><dd id="cart-shipping">0 đ</dd></div>
+            <div class="summary-total"><dt>Tổng cộng</dt><dd class="price" id="cart-total">0 đ</dd></div>
+          </dl>
+          <button class="button button-purple cart-checkout" type="button" data-action="checkout" disabled>Tiến hành thanh toán <i data-icon="arrow"></i></button>
+          <progress id="shopping-shipping-progress" max="1000000" value="0" hidden aria-label="Tiến độ miễn phí vận chuyển"></progress>
+          <div class="payment-note"><i data-icon="lock"></i> Thanh toán khi nhận hàng</div>
+        </aside>
+      </div>
+      <p class="cart-shipping-banner" id="cart-shipping-banner" hidden><i data-icon="truck"></i><span id="cart-shipping-text"></span></p>
+      <p class="form-message" id="cart-error" role="alert"></p>
+      <p class="visually-hidden" id="store-status" role="status"></p>
+    </div>
+  </main>
+</body>
+</html>
