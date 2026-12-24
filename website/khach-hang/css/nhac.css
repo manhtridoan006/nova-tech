@@ -1,0 +1,30 @@
+.shop-music{position:fixed;left:16px;bottom:18px;z-index:25;max-width:calc(100vw - 32px);font-size:.85rem}
+.shop-music[hidden],.shop-music [hidden]{display:none!important}
+.music-open{background:var(--purple,#6836ed);color:white;border:0;border-radius:999px;padding:11px 17px;box-shadow:0 4px 18px #0002;cursor:pointer;font-weight:650}
+.music-panel{position:absolute;bottom:calc(100% + 9px);left:0;width:268px;max-width:calc(100vw - 32px);padding:16px;border:1px solid var(--line,#ddd);border-radius:16px;background:white;color:#182033;box-shadow:0 12px 40px #15233d25;display:grid;gap:12px}
+.music-title{margin:0;overflow-wrap:anywhere;color:#475569}
+.music-close{position:absolute;right:9px;top:8px;border:0;background:transparent;font-size:24px;padding:0 6px}
+.music-actions{display:flex;gap:8px;align-items:center}
+.music-actions button{min-height:38px;flex:1;border:1px solid var(--line,#ddd);background:white;border-radius:8px;cursor:pointer}
+.music-actions [data-play]{flex:2;background:var(--purple,#6836ed);color:white;border:0}
+.music-panel label{display:grid;gap:5px}.music-panel input{width:100%;accent-color:var(--purple,#6836ed)}
+.music-msg{margin:0;color:#9f1239;font-size:.78rem}.music-msg:empty{display:none}
+@media(max-width:500px){.shop-music{left:10px;bottom:12px}.music-open{padding:9px 12px}}
+.music-window{min-height:36px;border:1px solid var(--line,#ddd);border-radius:8px;background:white;color:var(--purple,#6836ed);font-weight:650;cursor:pointer}
+.music-window-note{font-size:.76rem;color:#64748b;margin:0;line-height:1.35}
+.music-window-body{min-height:100vh;padding:16px;background:#f6f7fb}
+.music-window-heading{margin:0 0 12px;font-size:1.1rem;font-weight:700}
+.music-standalone{position:static;width:100%;max-width:none}
+.music-standalone .music-panel{position:static;width:100%;max-width:none;box-shadow:none}
+@media(max-width:700px){.shop-music:not(.music-standalone){bottom:72px}}
+.music-panel{width:344px;max-height:calc(100vh - 140px);max-height:calc(100dvh - 140px);overflow:auto;gap:12px;padding:17px;border-radius:20px}
+.music-now{display:flex;align-items:center;gap:12px;padding:12px;border-radius:12px;background:#f5f3ff;background:color-mix(in srgb,var(--purple,#6836ed) 9%,white)}
+.music-now>span{flex:none;width:46px;height:46px;display:grid;place-items:center;background:var(--purple,#6836ed);color:white;font-size:25px;border-radius:12px}
+.music-now>div{min-width:0}.music-now small{font-size:.7rem;color:#64748b}.music-title{color:#182033;font-weight:700;margin-top:3px}
+.music-actions button,.music-window,.music-modes button{min-height:42px}
+.music-progress{display:grid;gap:4px}.music-progress small{text-align:right;font-variant-numeric:tabular-nums;color:#64748b}
+.music-modes{display:flex;gap:6px}.music-modes button{flex:1;background:white;border:1px solid var(--line,#ddd);border-radius:9px;color:#334155;font-size:.78rem;cursor:pointer}
+.music-modes button[aria-pressed=true]{background:var(--purple,#6836ed);color:white}
+.music-panel select{width:100%;min-width:0;min-height:42px;border:1px solid var(--line,#ddd);border-radius:9px;padding:7px;background:white;color:#182033}
+.music-panel button:disabled{opacity:.5;cursor:default}.music-standalone .music-panel{max-height:none}
+@media(max-width:700px){.music-panel{max-height:calc(100dvh - 145px);gap:9px;padding:13px}.music-panel label{gap:2px}}

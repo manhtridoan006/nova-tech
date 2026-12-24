@@ -1,0 +1,435 @@
+/* Đảm bảo khung ngoài có khoảng cách lề đều giống 2 ô phía trên */
+#product-comments,
+.product-comments,
+[data-product-comments],
+#binh-luan {
+  padding: 24px 28px;
+  box-sizing: border-box;
+}
+
+/* Khung tiêu đề khu vực bình luận */
+.comments-head {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 16px;
+  padding-bottom: 14px;
+  margin-bottom: 18px;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.comments-head h2 {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  margin: 0 0 4px;
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #0f172a;
+}
+
+.comments-head p {
+  margin: 0;
+  font-size: 0.9rem;
+  color: #64748b;
+}
+
+.comment-count {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 26px;
+  height: 24px;
+  padding: 0 8px;
+  border-radius: 999px;
+  background: #ede9fe;
+  color: #6d28d9;
+  font-size: 0.8rem;
+  font-weight: 700;
+}
+
+/* Form viết bình luận */
+.comment-form {
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 14px;
+  padding: 16px;
+  margin-bottom: 16px;
+  transition: border-color 0.2s, box-shadow 0.2s, background-color 0.2s;
+}
+
+.comment-form:focus-within {
+  background: #ffffff;
+  border-color: #7c3aed;
+  box-shadow: 0 0 0 3px rgba(124, 58, 237, 0.12);
+}
+
+.comment-form label {
+  display: block;
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: #334155;
+}
+
+.comment-form textarea {
+  display: block;
+  width: 100%;
+  min-height: 92px;
+  margin-top: 8px;
+  padding: 12px;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  background: #ffffff;
+  resize: vertical;
+  font-family: inherit;
+  font-size: 0.95rem;
+  line-height: 1.5;
+  color: #0f172a;
+  outline: none;
+  box-sizing: border-box;
+  transition: border-color 0.2s;
+}
+
+.comment-form textarea:focus {
+  border-color: #7c3aed;
+}
+
+.comment-form-actions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: 12px;
+}
+
+.comment-form-actions small {
+  font-size: 0.82rem;
+  color: #64748b;
+  font-variant-numeric: tabular-nums;
+}
+
+.comment-form-actions small.near-limit {
+  color: #d97706;
+  font-weight: 600;
+}
+
+/* Khối nhắc đăng nhập */
+.comment-login {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 16px 20px;
+  margin-bottom: 16px;
+  border-radius: 14px;
+  background: linear-gradient(135deg, #f5f3ff, #f8fafc);
+  border: 1px solid #ddd6fe;
+  flex-wrap: wrap;
+}
+
+.comment-login p {
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.comment-login strong {
+  color: #0f172a;
+  font-size: 0.95rem;
+}
+
+.comment-login small {
+  color: #64748b;
+  font-size: 0.85rem;
+}
+
+/* Thông báo trạng thái (gửi/xóa/lỗi) */
+.comment-status {
+  margin: 0 0 12px;
+  padding: 10px 14px;
+  border-radius: 10px;
+  font-size: 0.88rem;
+  font-weight: 500;
+  background: #ecfdf5;
+  color: #047857;
+  border: 1px solid #a7f3d0;
+}
+
+.comment-status:empty {
+  display: none;
+}
+
+.comment-status.error {
+  background: #fef2f2;
+  color: #b91c1c;
+  border-color: #fecaca;
+}
+
+/* Danh sách bình luận */
+[data-comments] {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+[data-comments][aria-busy="true"] {
+  opacity: 0.65;
+  pointer-events: none;
+  transition: opacity 0.15s;
+}
+
+.product-comment {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  padding: 16px;
+  border-radius: 14px;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.product-comment:hover {
+  border-color: #cbd5e1;
+  box-shadow: 0 6px 16px rgba(15, 23, 42, 0.05);
+}
+
+.product-comment.is-admin {
+  background: #faf5ff;
+  border-color: #e9d5ff;
+}
+
+.comment-avatar {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  overflow: hidden;
+  background: linear-gradient(135deg, #7c3aed, #2563eb);
+  color: #ffffff;
+  font-weight: 700;
+  font-size: 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  text-transform: uppercase;
+  box-shadow: 0 2px 8px rgba(124, 58, 237, 0.25);
+}
+
+.comment-avatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.product-comment.is-admin .comment-avatar {
+  background: linear-gradient(135deg, #dc2626, #f59e0b);
+  box-shadow: 0 2px 8px rgba(220, 38, 38, 0.25);
+}
+
+.comment-main {
+  flex: 1;
+  min-width: 0;
+}
+
+.comment-author {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 6px;
+}
+
+.comment-author strong {
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: #0f172a;
+}
+
+.comment-admin {
+  display: inline-flex;
+  align-items: center;
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: #7c3aed;
+  color: #ffffff;
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+}
+
+.comment-author time {
+  margin-left: auto;
+  font-size: 0.8rem;
+  color: #64748b;
+}
+
+.comment-main > p {
+  margin: 0;
+  font-size: 0.95rem;
+  line-height: 1.6;
+  color: #334155;
+  white-space: pre-line;
+  word-break: break-word;
+}
+
+.comment-actions {
+  margin-top: 8px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+/* Trạng thái trống */
+.comment-empty {
+  margin: 0;
+  text-align: center;
+  padding: 36px 16px;
+  color: #64748b;
+  background: #f8fafc;
+  border-radius: 14px;
+  border: 1px dashed #cbd5e1;
+  font-size: 0.92rem;
+}
+
+/* ===== TỐI ƯU GIAO DIỆN ĐIỆN THOẠI ===== */
+@media (max-width: 640px) {
+  #product-comments,
+  .product-comments,
+  [data-product-comments],
+  #binh-luan {
+    padding: 16px;
+  }
+
+  .comments-head {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+    padding-bottom: 12px;
+    margin-bottom: 14px;
+  }
+
+  .comments-head h2 {
+    font-size: 1.12rem;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  .comments-head p {
+    font-size: 0.85rem;
+  }
+
+  /* Form bình luận gọn, không bị auto-zoom trên iPhone */
+  .comment-form {
+    padding: 12px;
+    border-radius: 12px;
+  }
+
+  .comment-form textarea {
+    font-size: 16px; /* Ngăn iOS tự zoom khi focus */
+    min-height: 84px;
+    padding: 10px;
+  }
+
+  .comment-form-actions {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 10px;
+  }
+
+  .comment-form-actions small {
+    text-align: right;
+  }
+
+  .comment-form-actions .button,
+  .comment-login .button {
+    width: 100%;
+    min-height: 44px;
+    justify-content: center;
+    font-size: 0.95rem;
+  }
+
+  /* Hộp nhắc đăng nhập */
+  .comment-login {
+    flex-direction: column;
+    align-items: stretch;
+    padding: 14px;
+    gap: 12px;
+  }
+
+  /* Thẻ bình luận */
+  [data-comments] {
+    gap: 10px;
+  }
+
+  .product-comment {
+    padding: 12px;
+    gap: 10px;
+    border-radius: 12px;
+  }
+
+  .comment-avatar {
+    width: 36px;
+    height: 36px;
+    font-size: 0.88rem;
+  }
+
+  .comment-author {
+    gap: 4px 8px;
+    margin-bottom: 6px;
+  }
+
+  .comment-author strong {
+    font-size: 0.92rem;
+  }
+
+  .comment-author time {
+    width: 100%;
+    margin-left: 0;
+    font-size: 0.78rem;
+  }
+
+  .comment-main > p {
+    font-size: 0.92rem;
+    line-height: 1.55;
+  }
+
+  .comment-actions {
+    margin-top: 6px;
+  }
+
+  .comment-actions .text-button {
+    padding: 6px 0;
+    font-size: 0.85rem;
+  }
+
+  /* Phân trang bình luận */
+  [data-comment-pager] {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 6px;
+    margin-top: 14px;
+  }
+
+  .comment-empty {
+    padding: 24px 12px;
+    font-size: 0.88rem;
+  }
+}
+
+/* Màn hình điện thoại rất nhỏ (<= 380px) */
+@media (max-width: 380px) {
+  .product-comment {
+    padding: 10px;
+    gap: 8px;
+  }
+
+  .comment-avatar {
+    width: 32px;
+    height: 32px;
+    font-size: 0.8rem;
+  }
+}
