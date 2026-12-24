@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Trang cá nhân · code lỏ store</title>
+  <link rel="icon" href="assets/brand/code-lo.svg">
+  <link rel="preload" as="font" type="font/woff2" href="assets/brand/inter.woff2" crossorigin>
+  <script type="module" src="dung-chung/js/ket-noi-giao-dien.js?v=29"></script>
+</head>
+<body data-page="profile">
+  <main class="wrap account-area">
+    <p id="profile-state" role="status">Đang tải trang cá nhân…</p>
+    <div id="profile-view" class="profile-grid" hidden>
+      <aside class="profile-aside">
+        <div id="profile-identity"></div>
+        <nav id="profile-tabs" aria-label="Tài khoản"></nav>
+        <div id="profile-actions"></div>
+      </aside>
+      <section class="profile-body" aria-labelledby="profile-title">
+        <div class="profile-heading">
+          <div><h1 id="profile-title"></h1><p id="profile-description"></p></div>
+          <span class="profile-mark"><i data-icon="shield"></i></span>
+        </div>
+        <div id="profile-panel"></div>
+      </section>
+    </div>
+  </main>
+</body>
+</html>

@@ -1,0 +1,22 @@
+/* Chỉ ghi đè màu trên trang khách khi một sự kiện thật sự được kích hoạt.
+   Màu cơ sở V12 vẫn nằm trong inline style; khi bỏ thuộc tính sẽ tự khôi phục. */
+:root[data-store-season]{
+ --purple:var(--season-accent)!important;
+ --violet:var(--season-hover)!important;
+ --soft:var(--season-soft)!important;
+ --bg:var(--season-background)!important;
+ --wash:var(--season-background)!important;
+ --line:var(--season-border)!important;
+}
+.season-ribbon{background:var(--season-accent,var(--purple));color:white}
+.season-ribbon-inner{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px 16px;padding-block:9px;min-width:0}
+.season-ribbon-inner>strong{flex:1 1 160px;font-size:.88rem;line-height:1.5;overflow-wrap:anywhere}
+.season-toggle{border:1px solid #ffffffa0;border-radius:8px;background:#ffffff18;color:white;min-height:36px;padding:6px 10px;font-size:.76rem;font-weight:650;white-space:normal;text-align:left}
+.season-toggle:hover:not(:disabled){background:#ffffff35}
+.season-toggle:focus-visible{outline:2px solid white;outline-offset:2px}
+.season-toggle:disabled{opacity:.8}
+.season-canvas{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:11;display:block}
+@media(max-width:420px){.season-ribbon-inner{gap:6px}.season-toggle{min-height:32px}}
+@media(prefers-reduced-motion:reduce){.season-canvas{display:none!important}}
+
+.season-ribbon .season-flag-icon{display:inline-block;width:27px;height:18px;object-fit:contain;vertical-align:middle;margin-inline-end:4px;border-radius:2px}

@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>code lỏ store · Quản trị</title>
+  <link rel="icon" href="assets/brand/code-lo.svg">
+  <link rel="preload" as="font" type="font/woff2" href="assets/brand/inter.woff2" crossorigin>
+  <script type="module" src="dung-chung/js/ket-noi-giao-dien.js?v=29"></script>
+</head>
+<body data-page="admin">
+  <section class="admin-gate container" id="admin-gate" hidden></section>
+  <div class="admin-layout" hidden>
+    <aside class="sidebar" id="sidebar">
+      <a href="quan-ly.html" class="admin-logo" aria-label="code lỏ store, quản trị"><span class="brand-name"><img src="assets/brand/code-lo.svg" alt="" data-shop-logo><span data-shop-name data-brand-split>code lỏ <b>store</b></span></span><small data-shop-tagline>By 5 coder lỏ cùng hợp tác phát triển</small></a>
+      <p class="sidebar-caption">KHÔNG GIAN LÀM VIỆC</p>
+      <nav class="admin-nav" aria-label="Quản trị"></nav>
+      <div class="sidebar-bottom"><a class="visit-store" href="index.html"><i data-icon="external"></i>Xem cửa hàng</a></div>
+    </aside>
+
+    <button type="button" class="sidebar-backdrop" id="sidebar-backdrop" aria-label="Đóng menu" hidden></button>
+    <div class="admin-main">
+      <header class="admin-top">
+        <div class="breadcrumbs"><button type="button" id="menu-toggle" class="icon-button menu-toggle" aria-expanded="false" aria-controls="sidebar" aria-label="Mở menu"><i data-icon="menu"></i></button> Quản trị <span>/</span> <strong id="breadcrumb">Tổng quan</strong></div>
+        <div class="admin-actions">
+          <button class="icon-button" type="button" id="notifications" aria-label="Thông báo"><i data-icon="bell"></i></button>
+          <details class="profile">
+            <summary><span class="soft-icon avatar"><i data-icon="user"></i></span><span><strong id="admin-name">Quản trị viên</strong><small id="admin-role">Quản trị viên</small></span><i data-icon="down"></i></summary>
+            <div class="profile-menu"><a href="#cai-dat">Cài đặt tài khoản</a><a href="index.html">Xem cửa hàng</a><button type="button" id="admin-logout">Đăng xuất</button></div>
+          </details>
+        </div>
+      </header>
+      <main class="dashboard" id="dashboard">
+        <section class="dashboard-head">
+          <div><p class="eyebrow" id="admin-eyebrow">Hiệu suất cửa hàng</p><h1 id="admin-title">Tổng quan kinh doanh</h1><p id="admin-description">Theo dõi doanh thu, đơn hàng và tồn kho của cửa hàng.</p></div>
+          <label class="date-control" id="date-control"><i data-icon="calendar"></i><select id="date-range" aria-label="Khoảng thời gian báo cáo"><option value="current">7 ngày gần nhất</option><option value="previous">7 ngày trước đó</option></select><i data-icon="down"></i></label>
+        </section>
+
+        <div id="overview" hidden></div>
+        <section class="detail-panel" id="admin-detail" hidden></section>
+      </main>
+    </div>
+  </div>
+  <dialog id="admin-dialog" aria-labelledby="admin-dialog-title">
+    <div class="dialog-heading"><h2 id="admin-dialog-title"></h2><button class="icon-button" type="button" data-close aria-label="Đóng"><i data-icon="close"></i></button></div>
+    <div id="admin-dialog-content"></div>
+  </dialog>
+</body>
+</html>

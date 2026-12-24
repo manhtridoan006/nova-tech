@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>code lỏ store · Tạo tài khoản</title>
+  <link rel="icon" href="assets/brand/code-lo.svg">
+  <link rel="preload" as="font" type="font/woff2" href="assets/brand/inter.woff2" crossorigin>
+  <script type="module" src="dung-chung/js/ket-noi-giao-dien.js?v=29"></script>
+</head>
+<body data-page="register">
+<!-- Đầu và cuối trang nằm trong shop/layout.js -->
+  <main class="inner-page auth-page" data-page-appearance="register">
+    <div class="container">
+      <a class="back-link" href="index.html"><i data-icon="back"></i> Về cửa hàng</a>
+      <section class="auth-card" aria-labelledby="auth-title">
+        <aside class="auth-aside">
+          <img data-appearance-image src="assets/account-hero.webp" alt="" width="428" height="187">
+          <div class="auth-aside-copy">
+            <span class="account-pill">THÀNH VIÊN <span data-shop-name>code lỏ store</span></span>
+            <h2 data-appearance="hero_title">Mua sắm dễ dàng hơn<br> với tài khoản của bạn.</h2>
+            <ul>
+              <li><i data-icon="check"></i> <span data-appearance="benefit_one">Theo dõi tiến độ giao hàng</span></li>
+              <li><i data-icon="check"></i> <span data-appearance="benefit_two">Lưu thông tin cho lần mua tiếp theo</span></li>
+            </ul>
+          </div>
+        </aside>
+        <div class="auth-side">
+          <div class="auth-panel" id="auth-panel">
+            <p class="eyebrow">Tài khoản khách hàng</p>
+            <h1 id="auth-title">Tạo tài khoản</h1>
+            <p class="auth-description">Đăng ký để theo dõi đơn và mua sắm nhanh hơn.</p>
+            <form class="auth-form" id="auth-form" method="post">
+              <label for="auth-name">Họ và tên</label>
+              <input id="auth-name" name="name" autocomplete="name" placeholder="Nguyễn Văn An" maxlength="100" required>
+              <label for="auth-email">Email</label>
+              <input id="auth-email" name="email" type="email" autocomplete="email" placeholder="ban@example.com" maxlength="190" required>
+              <label for="password">Mật khẩu</label>
+              <div class="password-field">
+                <input id="password" name="password" type="password" autocomplete="new-password" placeholder="8–35 ký tự" minlength="8" maxlength="70" data-password-limit required>
+                <button type="button" class="icon-button password-toggle" data-password="password" aria-label="Hiện mật khẩu" aria-pressed="false"><i data-icon="eye"></i></button>
+              </div>
+              <label for="password_confirm">Xác nhận mật khẩu</label>
+              <div class="password-field">
+                <input id="password_confirm" name="password_confirm" type="password" autocomplete="new-password" placeholder="Nhập lại mật khẩu" minlength="8" maxlength="70" data-password-limit required>
+                <button type="button" class="icon-button password-toggle" data-password="password_confirm" aria-label="Hiện xác nhận mật khẩu" aria-pressed="false"><i data-icon="eye"></i></button>
+              </div>
+              <p class="auth-terms">Khi đăng ký, bạn đồng ý với <button class="text-button" data-info="terms" type="button">Điều khoản sử dụng</button> của <span data-shop-name>code lỏ store</span>.</p>
+              <p class="form-message" role="alert" id="auth-message"></p>
+              <button class="button button-purple" type="submit" disabled>Tạo tài khoản</button>
+            </form>
+            <p class="auth-switch">Đã có tài khoản? <a id="auth-switch" href="dang-nhap.html">Đăng nhập</a></p>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+</body>
+</html>

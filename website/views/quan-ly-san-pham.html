@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Quản lý sản phẩm · code lỏ store</title>
+  <link rel="icon" href="assets/brand/code-lo.svg">
+  <link rel="preload" as="font" type="font/woff2" href="assets/brand/inter.woff2" crossorigin>
+  <script type="module" src="dung-chung/js/ket-noi-giao-dien.js?v=29"></script>
+</head>
+<body data-page="admin-product">
+  <header class="store-header">
+    <div class="container editor-header">
+      <a href="quan-ly.html#san-pham" class="admin-logo" aria-label="code lỏ store, quản trị"><span class="brand-name"><img src="assets/brand/code-lo.svg" alt="" data-shop-logo><span data-shop-name data-brand-split>code lỏ <b>store</b></span></span><small data-shop-tagline>By 5 coder lỏ cùng hợp tác phát triển</small></a>
+      <a class="back-link" href="quan-ly.html#san-pham"><i data-icon="back"></i> Về danh sách sản phẩm</a>
+    </div>
+  </header>
+  <main class="inner-page">
+    <div class="container editor-container">
+      <div class="editor-topline">
+        <div><p class="editor-breadcrumb">Quản trị / Sản phẩm</p><h1 id="editor-title">Quản lý sản phẩm</h1><p>Quản lý thông tin, hình ảnh, giá bán và thông số kỹ thuật.</p></div>
+        <a class="button product-outline" href="quan-ly.html#san-pham">Danh sách sản phẩm</a>
+      </div>
+      <p class="empty" id="editor-state" role="status">Đang tải thông tin…</p>
+      <p id="editor-saved" class="editor-saved" role="status" hidden>Đã lưu sản phẩm.</p>
+      <form class="shop-form product-editor" id="product-form" hidden>
+        <div class="editor-main">
+          <section class="panel editor-panel">
+            <div class="editor-section-head"><span class="soft-icon"><i data-icon="box"></i></span><div><h2>Thông tin sản phẩm</h2><p>Thông tin chính được hiển thị tại cửa hàng.</p></div></div>
+            <label class="editor-wide">Tên sản phẩm <input name="name" required maxlength="160" placeholder="Ví dụ: iPhone 16 Pro 256GB"></label>
+            <div class="form-grid">
+              <label>Mã SKU<input name="sku" required maxlength="40" placeholder="VD: CL-IP16-256"></label>
+              <label>Thương hiệu<input name="brand" required maxlength="100" placeholder="VD: Apple"></label>
+              <label>Danh mục<select name="category" required></select></label>
+              <label>Nhãn sản phẩm<input name="badge" maxlength="30" placeholder="VD: Bán chạy"></label>
+            </div>
+            <label class="editor-wide">Mô tả sản phẩm<textarea name="description" maxlength="3000" rows="5" placeholder="Giới thiệu sản phẩm, phiên bản, tình trạng và bảo hành…"></textarea><small class="editor-counter" id="description-count">0 / 3000</small></label>
+          </section>
+          <section class="panel editor-panel">
+            <div class="editor-section-head"><span class="soft-icon"><i data-icon="money"></i></span><div><h2>Giá và tồn kho</h2><p>Giá hiển thị và số lượng có thể đặt mua.</p></div></div>
+            <div class="form-grid price-editor-grid">
+              <label>Giá bán (₫)<input name="price" type="number" min="1" max="2000000000" required placeholder="0"></label>
+              <label>Giá cũ (₫)<input name="old_price" type="number" min="1" max="2000000000" placeholder="Không bắt buộc"></label>
+              <label>Tồn kho<input name="stock" type="number" min="0" max="1000000" required></label>
+              <div class="editor-price-tip"><span>Giảm giá dự kiến</span><strong id="discount-preview">—</strong></div>
+            </div>
+          </section>
+          <section class="panel editor-panel">
+            <div class="editor-section-head"><span class="soft-icon"><i data-icon="settings"></i></span><div><h2>Cấu hình và thông số kỹ thuật</h2><p>Tùy chỉnh theo danh mục và loại thiết bị.</p></div></div>
+            <datalist id="spec-labels"></datalist>
+            <div id="specification-rows"></div>
+            <button type="button" class="button product-outline editor-field" id="add-specification"><i data-icon="plus"></i> Thêm thông số</button>
+          </section>
+        </div>
+        <aside class="editor-side">
+          <section class="panel editor-panel">
+            <div class="editor-section-head"><span class="soft-icon"><i data-icon="image"></i></span><div><h2>Ảnh sản phẩm</h2><p>Xem trước ảnh ngay khi chọn.</p></div></div>
+            <div class="editor-media"><img id="editor-image" alt="Xem trước ảnh sản phẩm" hidden><div id="editor-image-empty"><i data-icon="image"></i><span>Chưa có ảnh</span></div></div>
+            <label class="editor-wide">Tên ảnh<input name="image" maxlength="255" placeholder="iphone.webp" aria-describedby="image-guide"></label>
+            <p class="editor-help" id="image-guide">Chỉ nhập tên ảnh trong assets, không cần gõ assets/. Có thể bỏ đuôi nếu tên duy nhất.</p>
+            <label class="editor-upload-label"><span><i data-icon="plus"></i> Hoặc tải ảnh từ máy</span><input id="product-image-file" type="file" accept="image/jpeg,image/png,image/webp,image/gif"></label>
+            <p id="editor-image-status" class="editor-help" role="status"></p>
+          </section>
+          <section class="panel editor-panel">
+            <div class="editor-section-head"><span class="soft-icon"><i data-icon="eye"></i></span><div><h2>Xem trước thẻ</h2><p>Thông tin khách hàng sẽ nhìn thấy.</p></div></div>
+            <div class="editor-mini-card">
+              <span id="preview-badge" class="editor-badge" hidden></span>
+              <div class="editor-mini-image"><img id="mini-image" alt="" hidden><i data-icon="box" id="mini-image-placeholder"></i></div>
+              <small id="mini-category">Danh mục</small><strong id="mini-name">Tên sản phẩm</strong>
+              <div class="editor-mini-price"><b id="mini-price">—</b><del id="mini-old-price" hidden></del></div>
+              <small id="mini-stock">Tồn kho: 0</small>
+            </div>
+          </section>
+          <section class="panel editor-panel">
+            <div class="editor-section-head"><span class="soft-icon"><i data-icon="check"></i></span><div><h2>Trạng thái hiển thị</h2><p>Chọn khi sản phẩm sẵn sàng mở bán.</p></div></div>
+            <label class="editor-toggle"><input type="checkbox" name="active" value="1"><span>Hiển thị tại cửa hàng</span></label>
+          </section>
+        </aside>
+        <div class="editor-savebar"><p class="form-message" role="alert"></p><div class="editor-actions">
+          <a class="button product-outline" href="quan-ly.html#san-pham">Quay lại</a>
+          <a class="button product-outline" id="preview-product" hidden>Xem trang khách hàng</a>
+          <button class="button button-purple" type="submit"><i data-icon="check"></i> Lưu sản phẩm</button>
+        </div></div>
+      </form>
+    </div>
+  </main>
+</body>
+</html>
