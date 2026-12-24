@@ -1,0 +1,10 @@
+{
+  "name": "srcweb-v29-local-qa",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Local-only browser and API test runner for SRCWEB V29",
+  "engines": { "node": ">=20" },
+  "scripts": { "test": "node run.mjs" },
+  "dependencies": { "playwright": "1.62.1" }
+}
