@@ -1,0 +1,35 @@
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import {webcrypto} from 'node:crypto';
+if(!globalThis.crypto)globalThis.crypto=webcrypto;
+const moduleUrl=s=>'data:text/javascript;base64,'+Buffer.from(s).toString('base64');
+const src=fs.readFileSync(new URL('../admin/giao-dien/pages/enterprise-state.js',import.meta.url),'utf8');
+const {validLines,purchaseTotal,purchaseKey}=await import(moduleUrl(src));
+const lines=[{id:1,quantity:5,unit_cost:10000},{id:2,quantity:7,unit_cost:20000}];
+assert.equal(validLines(lines),true);assert.equal(purchaseTotal(lines),190000);
+assert.equal(validLines([]),false);assert.equal(validLines([lines[0],lines[0]]),false);
+assert.equal(validLines([{id:1,quantity:0,unit_cost:100}]),false);
+assert.equal(validLines([{id:1,quantity:100001,unit_cost:100}]),false);
+assert.equal(validLines([{id:1,quantity:1,unit_cost:-1}]),false);
+assert.equal(validLines([{id:1,quantity:1,unit_cost:2000000001}]),false);
+assert.equal(validLines([{id:1,quantity:1.5,unit_cost:100}]),false);
+assert.equal(validLines(Array.from({length:21},(_,i)=>({id:i+1,quantity:1,unit_cost:1}))),false);
+assert.match(purchaseKey(),/^[a-f0-9]{32}$/);assert.notEqual(purchaseKey(),purchaseKey());
+// Prove the new module can render a dashboard and list from fixture data; no production DB.
+const core=moduleUrl('export const api=(...args)=>globalThis.mockApi(...args),escapeText=x=>String(x).replaceAll("&","&amp;").replaceAll("<","&lt;").replaceAll(">","&gt;").replaceAll("\\\"","&quot;"),formatMoney=x=>String(x)+" đ";');
+const js=fs.readFileSync(new URL('../admin/giao-dien/pages/doanh-nghiep.js',import.meta.url),'utf8')
+  .replace('../../../dung-chung/js/core.js?v=29',core).replace('./enterprise-state.js?v=29',moduleUrl(src));
+const {default:render}=await import(moduleUrl(js));
+const fixture=()=>{const root={innerHTML:"",addEventListener(){}},msg={textContent:"",classList:{toggle(){}}};return {root,msg,detail:{innerHTML:"",querySelector:s=>s==="[data-enterprise]"?root:msg}};};
+const sig=new AbortController().signal;
+let f=fixture();
+globalThis.mockApi=async()=>({orders:{pending:3,old_pending:2,old_shipping:1},support:4,returns:0,waiting:1,suppliers:2,receipts:{receipts:1,value:250000},recent:[{id:1,supplier_name:"<test>",received_at:"2026-12-21",total:250000}]});
+await render({detail:f.detail,signal:sig,subview:"tong-quan",data:{products:[]}});
+assert.match(f.root.innerHTML,/250000/);assert.match(f.root.innerHTML,/&lt;test&gt;/);assert.match(f.root.innerHTML,/Chờ xác nhận > 24 giờ|Chờ xác nhận &gt; 24 giờ/);
+f=fixture();globalThis.mockApi=async()=>({page:1,pages:2,total:11,q:"",rows:[{id:1,code:"NCC",name:"Test",phone:"",email:"",active:1,revision:1}]});
+await render({detail:f.detail,signal:sig,subview:"nha-cung-cap",data:{products:[]}});
+assert.match(f.root.innerHTML,/NCC/);assert.match(f.root.innerHTML,/Trang 1\/2/);
+f=fixture();globalThis.mockApi=async()=>({page:1,pages:1,total:1,status:"",rows:[{id:1,supplier_name:"Test",status:"draft",created_at:"2026-12-21",total:500}]});
+await render({detail:f.detail,signal:sig,subview:"phieu-nhap",data:{products:[]}});
+assert.match(f.root.innerHTML,/PN-000001/);assert.match(f.root.innerHTML,/Chờ nhập/);assert.match(f.root.innerHTML,/admin-warehouse-export/);
+console.log('PASS: purchase line validation, arithmetic, idempotency key, dashboard and lists fixture.');
