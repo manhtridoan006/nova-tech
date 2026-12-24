@@ -1,0 +1,99 @@
+﻿KIỂM THỬ TỰ ĐỘNG SRCWEB V29 TRÊN XAMPP (WINDOWS)
+==================================================
+
+1. CHUẨN BỊ
+-----------
+- Bật Apache và MySQL trong XAMPP. Kiểm tra website mở được trong Chrome bằng chính URL localhost.
+- Cài Node.js LTS (20 trở lên; khuyên dùng LTS mới) từ https://nodejs.org/ nếu máy chưa có.
+- Giải nén ZIP ra một thư mục riêng, ví dụ D:\SRCWEB_QA.
+  Không đặt bộ kiểm thử trong website đang chạy, không chép đè mã nguồn.
+- Lần đầu cần Internet để npm cài Playwright và tải Chromium.
+  Sau khi có các chương trình đó, bộ test chỉ gửi request tới localhost.
+
+2. CHẠY BẰNG FILE BAT
+----------------------
+Nhấp đúp RUN_TEST.bat, chờ cài đặt phụ thuộc.
+
+A. Nhập URL website chính xác trên máy bạn, ví dụ:
+   http://localhost/srcweb/website/
+   http://localhost/shop/
+   http://localhost:8080/shop/index.html
+   Không nhập link bên ngoài; bộ chạy chỉ chấp nhận localhost/127.0.0.1/[::1].
+
+B. Nhập đường dẫn THƯ MỤC WEBSITE chứa api.php và deploy/, ví dụ:
+   C:\xampp\htdocs\srcweb\website
+   (chọn đúng bản sao mã nguồn của bạn, không nhập tên tệp ZIP).
+   Có thể nhấn Enter để bỏ qua 13 script JS/PHP có sẵn trong source.
+   Nếu nhập thư mục, khi hỏi đường dẫn PHP, để mặc định C:\xampp\php\php.exe
+   nếu bạn cài XAMPP tại C:\xampp; nếu cài nơi khác, nhập đúng php.exe.
+
+C. Chọn chế độ:
+   CHỈ ĐỌC: nhấn Enter ở câu hỏi TEST-DB. Không tạo tài khoản/đơn/SKU, chỉ
+   đọc API và kiểm tra UI trong hồ sơ trình duyệt riêng của Playwright.
+   Giỏ hàng và lịch sử UI có thể thay đổi cục bộ trong trình duyệt test,
+   không ghi đơn thật. Website vẫn tự ghi log/rate-limit như lượt truy cập thường.
+
+   DB TEST: CHỈ nhập TEST-DB nếu đã cấu hình website tại đúng URL sử dụng
+   database riêng, đã sao lưu, KHÔNG chứa dữ liệu/giao dịch thật.
+   Bộ test sẽ tạo các tài khoản QA duy nhất, bình luận/yêu thích, SKU,
+   đơn hàng COD, nhà cung cấp và phiếu nhập thử. Không dùng thanh toán
+   online/SMTP thật. Một số bản ghi QA sẽ còn trong DB test; không có
+   chức năng tự xóa toàn bộ. Bỏ database test sau khi hoàn tất thay vì
+   chạy cleanup trên database đang hoạt động.
+
+   Khi được hỏi ADMIN ở chế độ DB TEST, nhập ADMIN nếu có tài khoản quản trị
+   thử nghiệm. Cửa sổ trình duyệt mở trang đăng nhập. Đăng nhập trực tiếp
+   trong cửa sổ đó (OTP nếu cần), quay lại CMD và nhấn Enter.
+   Không gửi tài khoản/mật khẩu cho ChatGPT. Runner không lưu mật khẩu.
+   Nếu bỏ qua, các ca yêu cầu Admin sẽ báo Blocked.
+
+3. LẤY KẾT QUẢ
+--------------
+Trong thư mục ket-qua có thư mục mới theo thời gian mỗi lượt chạy:
+   ket_qua.json    : gửi FILE NÀY vào ChatGPT để cập nhật Excel theo mã TC.
+   ket_qua.csv     : mở bằng Excel để xem dữ liệu chi tiết.
+   bao_cao.html    : nhấp đúp để xem báo cáo tổng hợp trong trình duyệt.
+   TC-...-guest.png: ảnh minh chứng một số trang công khai nếu chụp được.
+
+Không cần gửi thư mục node_modules, database.sql, file cấu hình, cookie,
+thông tin tài khoản, mật khẩu hay ảnh quản trị.
+Nếu có nhiều lần chạy, gửi ket_qua.json của lần cần cập nhật.
+Các ca Not Run trong lần chạy mới không tự phủ nhận Pass đã có ở báo cáo cũ.
+
+4. PHẠM VI
+----------
+Đầu vào: 113 mã TC trong Excel SRCWEB V29.
+Hỗ trợ tự động 83 mã (13 script JS/PHP có sẵn và 70 ca UI/API/HTTP).
+30 mã khác vẫn cần thực thi thủ công hoặc cấu hình chuyên biệt.
+Xem HO_TRO_TEST_CASE.csv để biết ca nào thuộc từng chế độ.
+
+Pass     : phạm vi đã kiểm tra đạt; không phải chứng nhận toàn hệ thống.
+Fail     : điều kiện kiểm tra không đạt hoặc thao tác bị lỗi; cần xem lý do.
+Blocked  : thiếu dữ liệu/quyền/cấu hình/phụ thuộc; cần chạy lại.
+Not Run  : chưa chạy; hoặc chỉ kiểm một phần (coverage=Partial, observed=Pass).
+Partial  : bằng chứng chỉ xác minh phần được nêu, không tự đánh Pass toàn ca.
+
+Các ca UI chạy bằng Chromium (fallback Chrome/Edge đã cài). Các ca API chạy
+bằng Playwright APIRequestContext; một số ca đối chiếu dữ liệu qua API thay vì
+đọc trực tiếp bảng DB. Chưa có xác minh thanh toán gateway thật, OTP email,
+phục hồi backup, cấu hình live, thử tải/DoS hay mọi tình huống thủ công.
+Số ca thực thi phụ thuộc dữ liệu thực tế, quyền và chế độ được chọn.
+
+5. KHẮC PHỤC LỖI THƯỜNG GẶP
+--------------------------
+- "Không kết nối đúng API SRCWEB": xem URL thực mở trong Chrome, kích hoạt
+  Apache/MySQL, đảm bảo URL tới thư mục gốc website có api.php.
+- Không có PHP: chọn đúng php.exe trong thư mục cài XAMPP.
+- Không mở được Chromium: kiểm tra Internet lần đầu và chạy trong CMD
+  (ở thư mục bộ test) lệnh: npx playwright install chromium
+- HTTP 429: website giới hạn API. Runner có thử đợi một lần; nếu vẫn Blocked,
+  đợi hết thời hạn giới hạn rồi chạy lại (không tắt bảo vệ trên web thật).
+- Thiếu SKU hoặc thông báo tắt: ca liên quan báo Blocked, không tự tạo fixture
+  ở chế độ chỉ đọc.
+- Nếu cửa sổ CMD dừng khi chờ Admin, đăng nhập ở cửa sổ Chromium test rồi
+  trở lại CMD bấm Enter. Không nhập thông tin thật.
+
+Mã nguồn runner được kiểm tra cú pháp, có thử trên API mock và các script
+JavaScript nguồn đã chạy thành công trong môi trường phát triển.
+Chưa chạy được máy chủ PHP/MySQL hoặc browser E2E của bạn từ ChatGPT.
+Kết quả thật sẽ được ghi sau khi RUN_TEST.bat chạy trên Windows của bạn.

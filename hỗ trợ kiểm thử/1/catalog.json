@@ -1,0 +1,680 @@
+[
+  {
+    "id": "TC-001",
+    "module": "Gói nguồn",
+    "name": "Toàn vẹn ZIP",
+    "priority": "P0"
+  },
+  {
+    "id": "TC-002",
+    "module": "Gói nguồn",
+    "name": "Đích định tuyến API",
+    "priority": "P0"
+  },
+  {
+    "id": "TC-003",
+    "module": "Gói nguồn",
+    "name": "Mẫu trang trong allowlist",
+    "priority": "P0"
+  },
+  {
+    "id": "TC-004",
+    "module": "Gói nguồn",
+    "name": "Cú pháp JavaScript",
+    "priority": "P0"
+  },
+  {
+    "id": "TC-005",
+    "module": "Gói nguồn",
+    "name": "Cấu trúc tệp SQL",
+    "priority": "P0"
+  },
+  {
+    "id": "TC-006",
+    "module": "Nhập kho & vận chuyển",
+    "name": "UI nhập kho và vận đơn",
+    "priority": "P1"
+  },
+  {
+    "id": "TC-007",
+    "module": "Nhập kho & vận chuyển",
+    "name": "Phiếu nhập và dashboard doanh nghiệp",
+    "priority": "P1"
+  },
+  {
+    "id": "TC-008",
+    "module": "Danh mục & sản phẩm",
+    "name": "So sánh, đã xem và lọc",
+    "priority": "P1"
+  },
+  {
+    "id": "TC-009",
+    "module": "Đổi trả & hỗ trợ",
+    "name": "Upload video theo phần",
+    "priority": "P1"
+  },
+  {
+    "id": "TC-010",
+    "module": "Giao diện & nội dung",
+    "name": "Thông báo mobile",
+    "priority": "P1"
+  },
+  {
+    "id": "TC-011",
+    "module": "Giao diện & nội dung",
+    "name": "Nhạc liên tục",
+    "priority": "P1"
+  },
+  {
+    "id": "TC-012",
+    "module": "Giao diện & nội dung",
+    "name": "Ngôn ngữ Việt/Anh",
+    "priority": "P1"
+  },
+  {
+    "id": "TC-013",
+    "module": "Nhập kho & vận chuyển",
+    "name": "Nghiệp vụ phiếu nhập PHP",
+    "priority": "P1"
+  },
+  {
+    "id": "TC-014",
+    "module": "Nhập kho & vận chuyển",
+    "name": "Nhập kho và ngày vận chuyển PHP",
+    "priority": "P1"
+  },
+  {
+    "id": "TC-015",
+    "module": "Bảo mật & phân quyền",
+    "name": "Bảo mật PHP",
+    "priority": "P1"
+  },
+  {
+    "id": "TC-016",
+    "module": "Hệ thống & bảo trì",
+    "name": "Chính sách backup PHP",
+    "priority": "P1"
+  },
+  {
+    "id": "TC-017",
+    "module": "Giao diện & nội dung",
+    "name": "Lịch sự kiện PHP",
+    "priority": "P1"
+  },
+  {
+    "id": "TC-018",
+    "module": "Giao diện & nội dung",
+    "name": "Danh sách nhạc PHP",
+    "priority": "P1"
+  },
+  {
+    "id": "TC-019",
+    "module": "Khởi động & cài đặt",
+    "name": "Import DB và mở trang chủ",
+    "priority": "P0"
+  },
+  {
+    "id": "TC-020",
+    "module": "Khởi động & cài đặt",
+    "name": "Kết nối DB bị gián đoạn",
+    "priority": "P0"
+  },
+  {
+    "id": "TC-021",
+    "module": "Tài khoản & hồ sơ",
+    "name": "Đăng ký thành công",
+    "priority": "P0"
+  },
+  {
+    "id": "TC-022",
+    "module": "Tài khoản & hồ sơ",
+    "name": "Email sai định dạng",
+    "priority": "P1"
+  },
+  {
+    "id": "TC-023",
+    "module": "Tài khoản & hồ sơ",
+    "name": "Độ dài mật khẩu",
+    "priority": "P1"
+  },
+  {
+    "id": "TC-024",
+    "module": "Tài khoản & hồ sơ",
+    "name": "Xác nhận mật khẩu không khớp",
+    "priority": "P1"
+  },
+  {
+    "id": "TC-025",
+    "module": "Tài khoản & hồ sơ",
+    "name": "Email trùng",
+    "priority": "P0"
+  },
+  {
+    "id": "TC-026",
+    "module": "Tài khoản & hồ sơ",
+    "name": "Đăng nhập đúng",
+    "priority": "P0"
+  },
+  {
+    "id": "TC-027",
+    "module": "Tài khoản & hồ sơ",
+    "name": "Đăng nhập sai mật khẩu",
+    "priority": "P0"
+  },
+  {
+    "id": "TC-028",
+    "module": "Tài khoản & hồ sơ",
+    "name": "Đăng xuất",
+    "priority": "P0"
+  },
+  {
+    "id": "TC-029",
+    "module": "Tài khoản & hồ sơ",
+    "name": "Sửa hồ sơ",
+    "priority": "P1"
+  },
+  {
+    "id": "TC-030",
+    "module": "Tài khoản & hồ sơ",
+    "name": "Tải ảnh đại diện",
+    "priority": "P1"
+  },
+  {
+    "id": "TC-031",
+    "module": "Tài khoản & hồ sơ",
+    "name": "Đổi mật khẩu",
+    "priority": "P0"
+  },
+  {
+    "id": "TC-032",
+    "module": "Tài khoản & hồ sơ",
+    "name": "Quên mật khẩu qua OTP",
+    "priority": "P1"
+  },
+  {
+    "id": "TC-033",
+    "module": "Tài khoản & hồ sơ",
+    "name": "OTP sai hoặc hết hạn",
+    "priority": "P1"
+  },
+  {
+    "id": "TC-034",
+    "module": "Danh mục & sản phẩm",
+    "name": "Danh mục và chi tiết SKU",
+    "priority": "P0"
+  },
+  {
+    "id": "TC-035",
+    "module": "Danh mục & sản phẩm",
+    "name": "Tìm kiếm tên sản phẩm",
+    "priority": "P1"
+  },
+  {
+    "id": "TC-036",
+    "module": "Danh mục & sản phẩm",
+    "name": "Lọc thương hiệu, giá, tồn",
+    "priority": "P1"
+  },
+  {
+    "id": "TC-037",
+    "module": "Danh mục & sản phẩm",
+    "name": "Phân trang 10 sản phẩm",
+    "priority": "P1"
+  },
+  {
+    "id": "TC-038",
+    "module": "Danh mục & sản phẩm",
+    "name": "So sánh tối đa 3 sản phẩm",
+    "priority": "P1"
+  },
+  {
+    "id": "TC-039",
+    "module": "Danh mục & sản phẩm",
+    "name": "Lịch sử đã xem",
+    "priority": "P2"
+  },
+  {
+    "id": "TC-040",
+    "module": "Danh mục & sản phẩm",
+    "name": "Gợi ý sản phẩm liên quan",
+    "priority": "P1"
+  },
+  {
+    "id": "TC-041",
+    "module": "Danh mục & sản phẩm",
+    "name": "Nhóm biến thể SKU",
+    "priority": "P1"
+  },
+  {
+    "id": "TC-042",
+    "module": "Danh mục & sản phẩm",
+    "name": "Thêm và bỏ yêu thích",
+    "priority": "P1"
+  },
+  {
+    "id": "TC-043",
+    "module": "Danh mục & sản phẩm",
+    "name": "Bình luận và quyền xóa",
+    "priority": "P1"
+  },
+  {
+    "id": "TC-044",
+    "module": "Giỏ hàng & thanh toán",
+    "name": "Thêm giỏ và số lượng",
+    "priority": "P0"
+  },
+  {
+    "id": "TC-045",
+    "module": "Giỏ hàng & thanh toán",
+    "name": "Số lượng và hết hàng",
+    "priority": "P0"
+  },
+  {
+    "id": "TC-046",
+    "module": "Giỏ hàng & thanh toán",
+    "name": "Mua ngay chỉ chọn SKU yêu cầu",
+    "priority": "P1"
+  },
+  {
+    "id": "TC-047",
+    "module": "Giỏ hàng & thanh toán",
+    "name": "Xóa hàng loạt dòng chọn",
+    "priority": "P1"
+  },
+  {
+    "id": "TC-048",
+    "module": "Giỏ hàng & thanh toán",
+    "name": "Phí vận chuyển tại ngưỡng",
+    "priority": "P0"
+  },
+  {
+    "id": "TC-049",
+    "module": "Giỏ hàng & thanh toán",
+    "name": "Voucher hợp lệ",
+    "priority": "P0"
+  },
+  {
+    "id": "TC-050",
+    "module": "Giỏ hàng & thanh toán",
+    "name": "Voucher sai hoặc hết hạn",
+    "priority": "P0"
+  },
+  {
+    "id": "TC-051",
+    "module": "Giỏ hàng & thanh toán",
+    "name": "Checkout COD",
+    "priority": "P0"
+  },
+  {
+    "id": "TC-052",
+    "module": "Giỏ hàng & thanh toán",
+    "name": "Giỏ trống, trùng SKU, quá 50 SKU",
+    "priority": "P0"
+  },
+  {
+    "id": "TC-053",
+    "module": "Giỏ hàng & thanh toán",
+    "name": "Điện thoại giao hàng sai",
+    "priority": "P0"
+  },
+  {
+    "id": "TC-054",
+    "module": "Giỏ hàng & thanh toán",
+    "name": "Giá thay đổi sau báo giá",
+    "priority": "P0"
+  },
+  {
+    "id": "TC-055",
+    "module": "Giỏ hàng & thanh toán",
+    "name": "Chống gửi lặp checkout",
+    "priority": "P0"
+  },
+  {
+    "id": "TC-056",
+    "module": "Giỏ hàng & thanh toán",
+    "name": "Tranh chấp tồn kho",
+    "priority": "P0"
+  },
+  {
+    "id": "TC-057",
+    "module": "Giỏ hàng & thanh toán",
+    "name": "Thanh toán online sandbox",
+    "priority": "P0"
+  },
+  {
+    "id": "TC-058",
+    "module": "Giỏ hàng & thanh toán",
+    "name": "Gateway chưa cấu hình",
+    "priority": "P0"
+  },
+  {
+    "id": "TC-059",
+    "module": "Đơn hàng",
+    "name": "Lịch sử và chi tiết đúng chủ",
+    "priority": "P0"
+  },
+  {
+    "id": "TC-060",
+    "module": "Đơn hàng",
+    "name": "Hủy đơn pending, hoàn kho",
+    "priority": "P0"
+  },
+  {
+    "id": "TC-061",
+    "module": "Đơn hàng",
+    "name": "Đổi địa chỉ đơn pending",
+    "priority": "P1"
+  },
+  {
+    "id": "TC-062",
+    "module": "Đơn hàng",
+    "name": "Không hủy/sửa đơn confirmed",
+    "priority": "P0"
+  },
+  {
+    "id": "TC-063",
+    "module": "Đơn hàng",
+    "name": "Xác nhận nhận hàng",
+    "priority": "P0"
+  },
+  {
+    "id": "TC-064",
+    "module": "Đơn hàng",
+    "name": "Admin xử lý trạng thái",
+    "priority": "P0"
+  },
+  {
+    "id": "TC-065",
+    "module": "Đơn hàng",
+    "name": "Chặn chuyển trạng thái sai",
+    "priority": "P0"
+  },
+  {
+    "id": "TC-066",
+    "module": "Đơn hàng",
+    "name": "Lọc và phân trang Admin",
+    "priority": "P1"
+  },
+  {
+    "id": "TC-067",
+    "module": "Đơn hàng",
+    "name": "Điểm thành viên",
+    "priority": "P1"
+  },
+  {
+    "id": "TC-068",
+    "module": "Đổi trả & hỗ trợ",
+    "name": "Tạo đổi trả đơn hoàn tất",
+    "priority": "P0"
+  },
+  {
+    "id": "TC-069",
+    "module": "Đổi trả & hỗ trợ",
+    "name": "Sai chủ, sai trạng thái, trùng đổi trả",
+    "priority": "P0"
+  },
+  {
+    "id": "TC-070",
+    "module": "Đổi trả & hỗ trợ",
+    "name": "Video sai định dạng hoặc lỗi tải",
+    "priority": "P1"
+  },
+  {
+    "id": "TC-071",
+    "module": "Đổi trả & hỗ trợ",
+    "name": "Không xem video người khác",
+    "priority": "P0"
+  },
+  {
+    "id": "TC-072",
+    "module": "Đổi trả & hỗ trợ",
+    "name": "Gửi và phản hồi ticket hỗ trợ",
+    "priority": "P1"
+  },
+  {
+    "id": "TC-073",
+    "module": "Đổi trả & hỗ trợ",
+    "name": "Ticket liên kết đơn người khác",
+    "priority": "P1"
+  },
+  {
+    "id": "TC-074",
+    "module": "Quản trị sản phẩm",
+    "name": "Thêm sản phẩm",
+    "priority": "P0"
+  },
+  {
+    "id": "TC-075",
+    "module": "Quản trị sản phẩm",
+    "name": "Sửa mô tả, giá, thông số",
+    "priority": "P1"
+  },
+  {
+    "id": "TC-076",
+    "module": "Quản trị sản phẩm",
+    "name": "SKU trùng, giá/tồn sai",
+    "priority": "P0"
+  },
+  {
+    "id": "TC-077",
+    "module": "Quản trị sản phẩm",
+    "name": "Xung đột cập nhật tồn",
+    "priority": "P0"
+  },
+  {
+    "id": "TC-078",
+    "module": "Quản trị sản phẩm",
+    "name": "Ẩn SKU đã phát sinh đơn",
+    "priority": "P0"
+  },
+  {
+    "id": "TC-079",
+    "module": "Quản trị sản phẩm",
+    "name": "Xóa SKU chưa bán",
+    "priority": "P1"
+  },
+  {
+    "id": "TC-080",
+    "module": "Quản trị sản phẩm",
+    "name": "Flash sale đúng khung thời gian",
+    "priority": "P1"
+  },
+  {
+    "id": "TC-081",
+    "module": "Nhập kho & vận chuyển",
+    "name": "Tạo và sửa nhà cung cấp",
+    "priority": "P1"
+  },
+  {
+    "id": "TC-082",
+    "module": "Nhập kho & vận chuyển",
+    "name": "Tạo phiếu nhập",
+    "priority": "P0"
+  },
+  {
+    "id": "TC-083",
+    "module": "Nhập kho & vận chuyển",
+    "name": "Phiếu nhập không hợp lệ",
+    "priority": "P0"
+  },
+  {
+    "id": "TC-084",
+    "module": "Nhập kho & vận chuyển",
+    "name": "Nhập kho từng phần",
+    "priority": "P0"
+  },
+  {
+    "id": "TC-085",
+    "module": "Nhập kho & vận chuyển",
+    "name": "Chống trùng đợt nhập",
+    "priority": "P0"
+  },
+  {
+    "id": "TC-086",
+    "module": "Nhập kho & vận chuyển",
+    "name": "Nhận vượt số còn lại",
+    "priority": "P0"
+  },
+  {
+    "id": "TC-087",
+    "module": "Nhập kho & vận chuyển",
+    "name": "Rollback nếu một SKU lỗi",
+    "priority": "P0"
+  },
+  {
+    "id": "TC-088",
+    "module": "Nhập kho & vận chuyển",
+    "name": "Hủy phiếu chưa nhập/nhập một phần",
+    "priority": "P0"
+  },
+  {
+    "id": "TC-089",
+    "module": "Nhập kho & vận chuyển",
+    "name": "Xuất CSV nhập kho",
+    "priority": "P1"
+  },
+  {
+    "id": "TC-090",
+    "module": "Nhập kho & vận chuyển",
+    "name": "Cập nhật và xem vận đơn",
+    "priority": "P0"
+  },
+  {
+    "id": "TC-091",
+    "module": "Nhập kho & vận chuyển",
+    "name": "Không sửa vận đơn đơn kết thúc",
+    "priority": "P0"
+  },
+  {
+    "id": "TC-092",
+    "module": "Nhập kho & vận chuyển",
+    "name": "Xung đột revision vận đơn",
+    "priority": "P0"
+  },
+  {
+    "id": "TC-093",
+    "module": "Giao diện & nội dung",
+    "name": "Banner và thông báo",
+    "priority": "P1"
+  },
+  {
+    "id": "TC-094",
+    "module": "Giao diện & nội dung",
+    "name": "Thông báo mobile/desktop",
+    "priority": "P1"
+  },
+  {
+    "id": "TC-095",
+    "module": "Giao diện & nội dung",
+    "name": "Đổi ngôn ngữ và chế độ tối",
+    "priority": "P1"
+  },
+  {
+    "id": "TC-096",
+    "module": "Giao diện & nội dung",
+    "name": "Nhạc liên tục khi chuyển trang",
+    "priority": "P2"
+  },
+  {
+    "id": "TC-097",
+    "module": "Giao diện & nội dung",
+    "name": "Sự kiện theo lịch",
+    "priority": "P1"
+  },
+  {
+    "id": "TC-098",
+    "module": "Giao diện & nội dung",
+    "name": "Kênh liên hệ",
+    "priority": "P2"
+  },
+  {
+    "id": "TC-099",
+    "module": "Hệ thống & bảo trì",
+    "name": "Bật bảo trì theo vai trò",
+    "priority": "P0"
+  },
+  {
+    "id": "TC-100",
+    "module": "Hệ thống & bảo trì",
+    "name": "Tắt bảo trì",
+    "priority": "P0"
+  },
+  {
+    "id": "TC-101",
+    "module": "Hệ thống & bảo trì",
+    "name": "Tạo/tải backup",
+    "priority": "P0"
+  },
+  {
+    "id": "TC-102",
+    "module": "Hệ thống & bảo trì",
+    "name": "Khóa/xóa backup",
+    "priority": "P0"
+  },
+  {
+    "id": "TC-103",
+    "module": "Hệ thống & bảo trì",
+    "name": "Dọn backup theo chính sách",
+    "priority": "P1"
+  },
+  {
+    "id": "TC-104",
+    "module": "Hệ thống & bảo trì",
+    "name": "Khôi phục snapshot cách ly",
+    "priority": "P0"
+  },
+  {
+    "id": "TC-105",
+    "module": "Bảo mật & phân quyền",
+    "name": "Khách không truy cập API Admin",
+    "priority": "P0"
+  },
+  {
+    "id": "TC-106",
+    "module": "Bảo mật & phân quyền",
+    "name": "POST thiếu CSRF",
+    "priority": "P0"
+  },
+  {
+    "id": "TC-107",
+    "module": "Bảo mật & phân quyền",
+    "name": "Sai action và phương thức",
+    "priority": "P1"
+  },
+  {
+    "id": "TC-108",
+    "module": "Bảo mật & phân quyền",
+    "name": "TOTP Admin",
+    "priority": "P0"
+  },
+  {
+    "id": "TC-109",
+    "module": "Bảo mật & phân quyền",
+    "name": "Tài khoản bị khóa",
+    "priority": "P0"
+  },
+  {
+    "id": "TC-110",
+    "module": "Bảo mật & phân quyền",
+    "name": "Giới hạn đăng nhập",
+    "priority": "P1"
+  },
+  {
+    "id": "TC-111",
+    "module": "Bảo mật & phân quyền",
+    "name": "Bảo vệ file nội bộ",
+    "priority": "P0"
+  },
+  {
+    "id": "TC-112",
+    "module": "Bảo mật & phân quyền",
+    "name": "Nội dung nhập được escape",
+    "priority": "P1"
+  },
+  {
+    "id": "TC-113",
+    "module": "Bảo mật & phân quyền",
+    "name": "Nhật ký quản trị",
+    "priority": "P1"
+  }
+]

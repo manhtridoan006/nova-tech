@@ -1,0 +1,114 @@
+﻿Mã TC,Phân hệ,Tên kịch bản,Ưu tiên,Chế độ / phạm vi
+TC-001,Gói nguồn,Toàn vẹn ZIP,P0,Thủ công / ngoài runner
+TC-002,Gói nguồn,Đích định tuyến API,P0,Thủ công / ngoài runner
+TC-003,Gói nguồn,Mẫu trang trong allowlist,P0,Thủ công / ngoài runner
+TC-004,Gói nguồn,Cú pháp JavaScript,P0,Thủ công / ngoài runner
+TC-005,Gói nguồn,Cấu trúc tệp SQL,P0,Thủ công / ngoài runner
+TC-006,Nhập kho & vận chuyển,UI nhập kho và vận đơn,P1,Script nguồn JS/PHP
+TC-007,Nhập kho & vận chuyển,Phiếu nhập và dashboard doanh nghiệp,P1,Script nguồn JS/PHP
+TC-008,Danh mục & sản phẩm,"So sánh, đã xem và lọc",P1,Script nguồn JS/PHP
+TC-009,Đổi trả & hỗ trợ,Upload video theo phần,P1,Script nguồn JS/PHP
+TC-010,Giao diện & nội dung,Thông báo mobile,P1,Script nguồn JS/PHP
+TC-011,Giao diện & nội dung,Nhạc liên tục,P1,Script nguồn JS/PHP
+TC-012,Giao diện & nội dung,Ngôn ngữ Việt/Anh,P1,Script nguồn JS/PHP
+TC-013,Nhập kho & vận chuyển,Nghiệp vụ phiếu nhập PHP,P1,Script nguồn JS/PHP
+TC-014,Nhập kho & vận chuyển,Nhập kho và ngày vận chuyển PHP,P1,Script nguồn JS/PHP
+TC-015,Bảo mật & phân quyền,Bảo mật PHP,P1,Script nguồn JS/PHP
+TC-016,Hệ thống & bảo trì,Chính sách backup PHP,P1,Script nguồn JS/PHP
+TC-017,Giao diện & nội dung,Lịch sự kiện PHP,P1,Script nguồn JS/PHP
+TC-018,Giao diện & nội dung,Danh sách nhạc PHP,P1,Script nguồn JS/PHP
+TC-019,Khởi động & cài đặt,Import DB và mở trang chủ,P0,Chỉ đọc / UI/API
+TC-020,Khởi động & cài đặt,Kết nối DB bị gián đoạn,P0,Thủ công / ngoài runner
+TC-021,Tài khoản & hồ sơ,Đăng ký thành công,P0,DB test / khách
+TC-022,Tài khoản & hồ sơ,Email sai định dạng,P1,DB test / khách
+TC-023,Tài khoản & hồ sơ,Độ dài mật khẩu,P1,DB test / khách
+TC-024,Tài khoản & hồ sơ,Xác nhận mật khẩu không khớp,P1,DB test / khách
+TC-025,Tài khoản & hồ sơ,Email trùng,P0,DB test / khách
+TC-026,Tài khoản & hồ sơ,Đăng nhập đúng,P0,DB test / khách
+TC-027,Tài khoản & hồ sơ,Đăng nhập sai mật khẩu,P0,DB test / khách
+TC-028,Tài khoản & hồ sơ,Đăng xuất,P0,DB test / khách
+TC-029,Tài khoản & hồ sơ,Sửa hồ sơ,P1,DB test / khách
+TC-030,Tài khoản & hồ sơ,Tải ảnh đại diện,P1,DB test / khách
+TC-031,Tài khoản & hồ sơ,Đổi mật khẩu,P0,DB test / khách
+TC-032,Tài khoản & hồ sơ,Quên mật khẩu qua OTP,P1,Thủ công / ngoài runner
+TC-033,Tài khoản & hồ sơ,OTP sai hoặc hết hạn,P1,Thủ công / ngoài runner
+TC-034,Danh mục & sản phẩm,Danh mục và chi tiết SKU,P0,Chỉ đọc / UI/API
+TC-035,Danh mục & sản phẩm,Tìm kiếm tên sản phẩm,P1,Chỉ đọc / UI/API
+TC-036,Danh mục & sản phẩm,"Lọc thương hiệu, giá, tồn",P1,Chỉ đọc / UI/API
+TC-037,Danh mục & sản phẩm,Phân trang 10 sản phẩm,P1,Chỉ đọc / UI/API
+TC-038,Danh mục & sản phẩm,So sánh tối đa 3 sản phẩm,P1,Chỉ đọc / UI/API
+TC-039,Danh mục & sản phẩm,Lịch sử đã xem,P2,Chỉ đọc / UI/API
+TC-040,Danh mục & sản phẩm,Gợi ý sản phẩm liên quan,P1,Chỉ đọc / UI/API
+TC-041,Danh mục & sản phẩm,Nhóm biến thể SKU,P1,DB test + Admin
+TC-042,Danh mục & sản phẩm,Thêm và bỏ yêu thích,P1,DB test / khách
+TC-043,Danh mục & sản phẩm,Bình luận và quyền xóa,P1,DB test / khách
+TC-044,Giỏ hàng & thanh toán,Thêm giỏ và số lượng,P0,Chỉ đọc / UI/API
+TC-045,Giỏ hàng & thanh toán,Số lượng và hết hàng,P0,DB test + Admin
+TC-046,Giỏ hàng & thanh toán,Mua ngay chỉ chọn SKU yêu cầu,P1,Chỉ đọc / UI/API
+TC-047,Giỏ hàng & thanh toán,Xóa hàng loạt dòng chọn,P1,Chỉ đọc / UI/API
+TC-048,Giỏ hàng & thanh toán,Phí vận chuyển tại ngưỡng,P0,DB test + Admin
+TC-049,Giỏ hàng & thanh toán,Voucher hợp lệ,P0,Thủ công / ngoài runner
+TC-050,Giỏ hàng & thanh toán,Voucher sai hoặc hết hạn,P0,DB test + Admin
+TC-051,Giỏ hàng & thanh toán,Checkout COD,P0,DB test + Admin
+TC-052,Giỏ hàng & thanh toán,"Giỏ trống, trùng SKU, quá 50 SKU",P0,DB test + Admin
+TC-053,Giỏ hàng & thanh toán,Điện thoại giao hàng sai,P0,DB test + Admin
+TC-054,Giỏ hàng & thanh toán,Giá thay đổi sau báo giá,P0,DB test + Admin
+TC-055,Giỏ hàng & thanh toán,Chống gửi lặp checkout,P0,DB test + Admin
+TC-056,Giỏ hàng & thanh toán,Tranh chấp tồn kho,P0,DB test + Admin
+TC-057,Giỏ hàng & thanh toán,Thanh toán online sandbox,P0,Thủ công / ngoài runner
+TC-058,Giỏ hàng & thanh toán,Gateway chưa cấu hình,P0,DB test + Admin
+TC-059,Đơn hàng,Lịch sử và chi tiết đúng chủ,P0,DB test + Admin
+TC-060,Đơn hàng,"Hủy đơn pending, hoàn kho",P0,DB test + Admin
+TC-061,Đơn hàng,Đổi địa chỉ đơn pending,P1,DB test + Admin
+TC-062,Đơn hàng,Không hủy/sửa đơn confirmed,P0,DB test + Admin
+TC-063,Đơn hàng,Xác nhận nhận hàng,P0,DB test + Admin
+TC-064,Đơn hàng,Admin xử lý trạng thái,P0,DB test + Admin
+TC-065,Đơn hàng,Chặn chuyển trạng thái sai,P0,DB test + Admin
+TC-066,Đơn hàng,Lọc và phân trang Admin,P1,Thủ công / ngoài runner
+TC-067,Đơn hàng,Điểm thành viên,P1,DB test + Admin
+TC-068,Đổi trả & hỗ trợ,Tạo đổi trả đơn hoàn tất,P0,Thủ công / ngoài runner
+TC-069,Đổi trả & hỗ trợ,"Sai chủ, sai trạng thái, trùng đổi trả",P0,Thủ công / ngoài runner
+TC-070,Đổi trả & hỗ trợ,Video sai định dạng hoặc lỗi tải,P1,Thủ công / ngoài runner
+TC-071,Đổi trả & hỗ trợ,Không xem video người khác,P0,Thủ công / ngoài runner
+TC-072,Đổi trả & hỗ trợ,Gửi và phản hồi ticket hỗ trợ,P1,DB test + Admin
+TC-073,Đổi trả & hỗ trợ,Ticket liên kết đơn người khác,P1,DB test + Admin
+TC-074,Quản trị sản phẩm,Thêm sản phẩm,P0,DB test + Admin
+TC-075,Quản trị sản phẩm,"Sửa mô tả, giá, thông số",P1,DB test + Admin
+TC-076,Quản trị sản phẩm,"SKU trùng, giá/tồn sai",P0,DB test + Admin
+TC-077,Quản trị sản phẩm,Xung đột cập nhật tồn,P0,DB test + Admin
+TC-078,Quản trị sản phẩm,Ẩn SKU đã phát sinh đơn,P0,DB test + Admin
+TC-079,Quản trị sản phẩm,Xóa SKU chưa bán,P1,DB test + Admin
+TC-080,Quản trị sản phẩm,Flash sale đúng khung thời gian,P1,Thủ công / ngoài runner
+TC-081,Nhập kho & vận chuyển,Tạo và sửa nhà cung cấp,P1,DB test + Admin
+TC-082,Nhập kho & vận chuyển,Tạo phiếu nhập,P0,DB test + Admin
+TC-083,Nhập kho & vận chuyển,Phiếu nhập không hợp lệ,P0,DB test + Admin
+TC-084,Nhập kho & vận chuyển,Nhập kho từng phần,P0,DB test + Admin
+TC-085,Nhập kho & vận chuyển,Chống trùng đợt nhập,P0,DB test + Admin
+TC-086,Nhập kho & vận chuyển,Nhận vượt số còn lại,P0,DB test + Admin
+TC-087,Nhập kho & vận chuyển,Rollback nếu một SKU lỗi,P0,DB test + Admin
+TC-088,Nhập kho & vận chuyển,Hủy phiếu chưa nhập/nhập một phần,P0,DB test + Admin
+TC-089,Nhập kho & vận chuyển,Xuất CSV nhập kho,P1,DB test + Admin
+TC-090,Nhập kho & vận chuyển,Cập nhật và xem vận đơn,P0,DB test + Admin
+TC-091,Nhập kho & vận chuyển,Không sửa vận đơn đơn kết thúc,P0,DB test + Admin
+TC-092,Nhập kho & vận chuyển,Xung đột revision vận đơn,P0,DB test + Admin
+TC-093,Giao diện & nội dung,Banner và thông báo,P1,Thủ công / ngoài runner
+TC-094,Giao diện & nội dung,Thông báo mobile/desktop,P1,Chỉ đọc / UI/API
+TC-095,Giao diện & nội dung,Đổi ngôn ngữ và chế độ tối,P1,Thủ công / ngoài runner
+TC-096,Giao diện & nội dung,Nhạc liên tục khi chuyển trang,P2,Thủ công / ngoài runner
+TC-097,Giao diện & nội dung,Sự kiện theo lịch,P1,Thủ công / ngoài runner
+TC-098,Giao diện & nội dung,Kênh liên hệ,P2,Chỉ đọc / UI/API
+TC-099,Hệ thống & bảo trì,Bật bảo trì theo vai trò,P0,Thủ công / ngoài runner
+TC-100,Hệ thống & bảo trì,Tắt bảo trì,P0,Thủ công / ngoài runner
+TC-101,Hệ thống & bảo trì,Tạo/tải backup,P0,Thủ công / ngoài runner
+TC-102,Hệ thống & bảo trì,Khóa/xóa backup,P0,Thủ công / ngoài runner
+TC-103,Hệ thống & bảo trì,Dọn backup theo chính sách,P1,Thủ công / ngoài runner
+TC-104,Hệ thống & bảo trì,Khôi phục snapshot cách ly,P0,Thủ công / ngoài runner
+TC-105,Bảo mật & phân quyền,Khách không truy cập API Admin,P0,DB test / khách
+TC-106,Bảo mật & phân quyền,POST thiếu CSRF,P0,DB test / khách
+TC-107,Bảo mật & phân quyền,Sai action và phương thức,P1,Chỉ đọc / UI/API
+TC-108,Bảo mật & phân quyền,TOTP Admin,P0,Thủ công / ngoài runner
+TC-109,Bảo mật & phân quyền,Tài khoản bị khóa,P0,Thủ công / ngoài runner
+TC-110,Bảo mật & phân quyền,Giới hạn đăng nhập,P1,Thủ công / ngoài runner
+TC-111,Bảo mật & phân quyền,Bảo vệ file nội bộ,P0,Chỉ đọc / UI/API
+TC-112,Bảo mật & phân quyền,Nội dung nhập được escape,P1,DB test / khách
+TC-113,Bảo mật & phân quyền,Nhật ký quản trị,P1,Thủ công / ngoài runner
